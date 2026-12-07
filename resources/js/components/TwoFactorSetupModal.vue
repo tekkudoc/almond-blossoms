@@ -322,17 +322,17 @@ watch(
 .custom-otp-slot {
     width: 3rem !important;
     height: 3.5rem !important;
-    border: 1px solid rgba(205, 159, 174, 0.4) !important; /* brand-rose */
+    border: 1px solid color-mix(in srgb, var(--color-brand-rose) 40%, transparent) !important; /* brand-rose */
     border-radius: 0.25rem !important;
     background-color: #ffffff;
     font-size: 1.5rem !important;
-    color: #5a182c !important; /* brand-wine */
+    color: var(--color-brand-wine) !important; /* brand-wine */
     font-family: 'Montserrat', sans-serif !important;
     transition: all 0.3s ease;
 }
 
 .custom-otp-slot:focus-within {
-    border-color: #5a182c !important;
-    box-shadow: 0 0 0 1px #5a182c !important;
+    border-color: var(--color-brand-wine) !important;
+    box-shadow: 0 0 0 1px var(--color-brand-wine) !important;
 }
 </style>

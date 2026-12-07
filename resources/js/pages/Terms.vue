@@ -106,7 +106,7 @@ defineOptions({ layout: PublicLayout });
                     information, please refer to our
                     <Link
                         href="/privacy-policy"
-                        class="text-brand-rose underline hover:text-brand-wine"
+                        class="text-brand-link underline hover:text-brand-wine"
                         >Privacy Policy</Link
                     >.
                 </p>
@@ -150,7 +150,7 @@ defineOptions({ layout: PublicLayout });
                     at:<br />
                     <a
                         href="mailto:hello@almond-blossoms.com"
-                        class="mt-2 inline-block text-brand-rose underline hover:text-brand-wine"
+                        class="mt-2 inline-block text-brand-link underline hover:text-brand-wine"
                         >hello@almond-blossoms.com</a
                     >
                 </p>
@@ -167,6 +167,6 @@ defineOptions({ layout: PublicLayout });
     margin-right: 0.15em;
     line-height: 0.75;
     font-style: italic;
-    color: #cd9fae;
+    color: var(--color-brand-rose);
 }
 </style>

@@ -287,13 +287,16 @@ defineOptions({ layout: PublicLayout });
 
 /* ─── Design tokens ─── */
 .page-wrapper {
-    --wine: #4a1c2f;
-    --rose: #c4788f;
-    --mauve: #9b6b7e;
-    --blush: #f5e8ec;
-    --light: #fdf6f8;
+    --wine: var(--color-brand-wine);
+    --rose: var(--color-brand-rose);
+    --mauve: var(--color-brand-mauve);
+    --blush: var(--color-brand-petal);
+    --light: var(--color-brand-blush);
     --cream: #faf4ef;
-    --dark: #2d0f1e;
+    --dark: var(--color-brand-dark);
+    --heading: var(--color-brand-heading);
+    --subheading: var(--color-brand-subheading);
+    --link: var(--color-brand-link);
 
     font-family: Georgia, 'Times New Roman', serif;
     color: var(--wine);
@@ -318,11 +321,11 @@ defineOptions({ layout: PublicLayout });
     background:
         linear-gradient(
             160deg,
-            rgba(74, 28, 47, 0.62) 0%,
-            rgba(74, 28, 47, 0.28) 60%,
-            rgba(74, 28, 47, 0.55) 100%
+            color-mix(in srgb, var(--wine) 62%, transparent) 0%,
+            color-mix(in srgb, var(--wine) 28%, transparent) 60%,
+            color-mix(in srgb, var(--wine) 55%, transparent) 100%
         ),
-        url('https://images.pexels.com/photos/8104206/pexels-photo-8104206.jpeg?w=1800&q=80')
+        url('/images/creche/hero.jpg')
             center / cover no-repeat;
     transform: scale(1.04);
     animation: heroZoom 18s ease-in-out infinite alternate;
@@ -341,7 +344,7 @@ defineOptions({ layout: PublicLayout });
     position: absolute;
     width: 110px;
     height: 110px;
-    border-color: rgba(196, 120, 143, 0.5);
+    border-color: color-mix(in srgb, var(--rose) 50%, transparent);
     border-style: solid;
     z-index: 2;
     pointer-events: none;
@@ -379,7 +382,7 @@ defineOptions({ layout: PublicLayout });
 .hero-quote {
     font-family: 'Tangerine', cursive;
     font-size: clamp(3rem, 7vw, 6rem);
-    color: rgba(245, 232, 236, 0.9);
+    color: color-mix(in srgb, var(--blush) 90%, transparent);
     line-height: 1.1;
     margin-bottom: 1.5rem;
     opacity: 0;
@@ -397,7 +400,7 @@ defineOptions({ layout: PublicLayout });
 }
 .hero-title em {
     font-style: italic;
-    color: rgba(196, 120, 143, 0.9);
+    color: color-mix(in srgb, var(--rose) 90%, transparent);
 }
 .hero-sub {
     font-weight: 200;
@@ -432,7 +435,7 @@ defineOptions({ layout: PublicLayout });
     height: 50px;
     background: linear-gradient(
         to bottom,
-        rgba(196, 120, 143, 0.8),
+        color-mix(in srgb, var(--rose) 80%, transparent),
         transparent
     );
     animation: scrollPulse 2.4s ease-in-out infinite;
@@ -482,13 +485,13 @@ defineOptions({ layout: PublicLayout });
     font-family: 'Lavishly Yours', cursive;
     font-weight: 400;
     font-size: clamp(2rem, 4vw, 3.2rem);
-    color: var(--wine);
+    color: var(--heading);
 }
 .section-body {
     font-weight: 200;
     font-size: 0.95rem;
     line-height: 1.9;
-    color: rgba(74, 28, 47, 0.65);
+    color: color-mix(in srgb, var(--wine) 65%, transparent);
     max-width: 560px;
     margin: 1.5rem auto 0;
 }
@@ -524,7 +527,7 @@ defineOptions({ layout: PublicLayout });
     font-family: Georgia, 'Times New Roman', serif;
     font-size: 1.05rem;
     line-height: 2;
-    color: rgba(74, 28, 47, 0.78);
+    color: color-mix(in srgb, var(--wine) 78%, transparent);
     margin-bottom: 1.5rem;
     text-align: left;
 }
@@ -552,7 +555,7 @@ defineOptions({ layout: PublicLayout });
 }
 .card {
     background: var(--cream);
-    border: 1px solid rgba(196, 120, 143, 0.18);
+    border: 1px solid color-mix(in srgb, var(--rose) 18%, transparent);
     padding: 3.5rem 2.5rem;
     text-align: center;
     position: relative;
@@ -562,13 +565,13 @@ defineOptions({ layout: PublicLayout });
 }
 .card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 24px 60px rgba(74, 28, 47, 0.1);
+    box-shadow: 0 24px 60px color-mix(in srgb, var(--wine) 10%, transparent);
 }
 .card-num {
     font-family: 'Tangerine', cursive;
     font-style: italic;
     font-size: 5rem;
-    color: rgba(196, 120, 143, 0.12);
+    color: color-mix(in srgb, var(--rose) 12%, transparent);
     position: absolute;
     top: 1rem;
     right: 1.5rem;
@@ -583,22 +586,22 @@ defineOptions({ layout: PublicLayout });
     font-family: 'Lavishly Yours', cursive;
     font-weight: 500;
     font-size: 1.6rem;
-    color: var(--wine);
+    color: var(--subheading);
     margin-bottom: 1rem;
 }
 .card p {
     font-weight: 200;
     font-size: 0.88rem;
     line-height: 1.85;
-    color: rgba(74, 28, 47, 0.65);
+    color: color-mix(in srgb, var(--wine) 65%, transparent);
 }
 .bespoke-quote {
     max-width: 700px;
     margin: 5rem auto 0;
     text-align: center;
     padding: 3rem;
-    border-top: 1px solid rgba(196, 120, 143, 0.2);
-    border-bottom: 1px solid rgba(196, 120, 143, 0.2);
+    border-top: 1px solid color-mix(in srgb, var(--rose) 20%, transparent);
+    border-bottom: 1px solid color-mix(in srgb, var(--rose) 20%, transparent);
 }
 .bespoke-quote p {
     font-family: Georgia, 'Times New Roman', serif;
@@ -625,12 +628,12 @@ defineOptions({ layout: PublicLayout });
     background:
         radial-gradient(
             ellipse 60% 80% at 10% 50%,
-            rgba(196, 120, 143, 0.07) 0%,
+            color-mix(in srgb, var(--rose) 7%, transparent) 0%,
             transparent 60%
         ),
         radial-gradient(
             ellipse 50% 60% at 90% 30%,
-            rgba(196, 120, 143, 0.05) 0%,
+            color-mix(in srgb, var(--rose) 5%, transparent) 0%,
             transparent 60%
         );
 }
@@ -662,12 +665,12 @@ defineOptions({ layout: PublicLayout });
     font-weight: 200;
     font-size: 0.95rem;
     line-height: 1.9;
-    color: rgba(245, 232, 236, 0.65);
+    color: color-mix(in srgb, var(--blush) 65%, transparent);
     margin-bottom: 2rem;
 }
 .ofsted-badge {
     display: inline-block;
-    border: 1px solid rgba(196, 120, 143, 0.3);
+    border: 1px solid color-mix(in srgb, var(--rose) 30%, transparent);
     padding: 0.6rem 1.2rem;
     font-size: 0.6rem;
     font-weight: 500;
@@ -677,7 +680,7 @@ defineOptions({ layout: PublicLayout });
 }
 .ratios-card {
     background: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(196, 120, 143, 0.2);
+    border: 1px solid color-mix(in srgb, var(--rose) 20%, transparent);
     padding: 3rem;
     backdrop-filter: blur(8px);
 }
@@ -686,7 +689,7 @@ defineOptions({ layout: PublicLayout });
     align-items: baseline;
     gap: 1.5rem;
     padding: 1.25rem 0;
-    border-bottom: 1px solid rgba(196, 120, 143, 0.1);
+    border-bottom: 1px solid color-mix(in srgb, var(--rose) 10%, transparent);
 }
 .ratio-row:last-child {
     border-bottom: none;
@@ -703,7 +706,7 @@ defineOptions({ layout: PublicLayout });
 .ratio-text {
     font-weight: 200;
     font-size: 0.9rem;
-    color: rgba(245, 232, 236, 0.7);
+    color: color-mix(in srgb, var(--blush) 70%, transparent);
     line-height: 1.5;
 }
 .ratio-text strong {
@@ -736,7 +739,7 @@ defineOptions({ layout: PublicLayout });
     font-family: 'Lavishly Yours', cursive;
     font-weight: 400;
     font-size: clamp(2rem, 4vw, 3rem);
-    color: var(--wine);
+    color: var(--heading);
     line-height: 1.2;
     margin: 1rem 0 2rem;
 }
@@ -749,7 +752,7 @@ defineOptions({ layout: PublicLayout });
     font-weight: 200;
     font-size: 0.95rem;
     line-height: 1.9;
-    color: rgba(74, 28, 47, 0.72);
+    color: color-mix(in srgb, var(--wine) 72%, transparent);
     margin-bottom: 1.2rem;
 }
 .pricing-box {
@@ -757,10 +760,10 @@ defineOptions({ layout: PublicLayout });
     flex-direction: column;
     align-items: center;
     background: #fff;
-    border: 1px solid rgba(196, 120, 143, 0.2);
+    border: 1px solid color-mix(in srgb, var(--rose) 20%, transparent);
     padding: 2rem 2.5rem;
     margin-top: 1.5rem;
-    box-shadow: 0 12px 40px rgba(74, 28, 47, 0.07);
+    box-shadow: 0 12px 40px color-mix(in srgb, var(--wine) 7%, transparent);
 }
 .pricing-label {
     font-size: 0.6rem;
@@ -782,7 +785,7 @@ defineOptions({ layout: PublicLayout });
     margin-top: 1rem;
     font-family: 'Tangerine', cursive;
     font-size: 2.2rem;
-    color: var(--rose);
+    color: var(--link);
     text-decoration: none;
     transition: color 0.3s;
 }
@@ -792,15 +795,15 @@ defineOptions({ layout: PublicLayout });
 
 .checklist-card {
     background: #fff;
-    border: 1px solid rgba(196, 120, 143, 0.15);
+    border: 1px solid color-mix(in srgb, var(--rose) 15%, transparent);
     padding: 3rem;
-    box-shadow: 0 16px 60px rgba(74, 28, 47, 0.08);
+    box-shadow: 0 16px 60px color-mix(in srgb, var(--wine) 8%, transparent);
 }
 .checklist-card h3 {
     font-family: 'Lavishly Yours', cursive;
     font-weight: 500;
     font-size: 1.9rem;
-    color: var(--wine);
+    color: var(--subheading);
     margin-bottom: 0.5rem;
 }
 .checklist-divider {
@@ -809,8 +812,8 @@ defineOptions({ layout: PublicLayout });
     font-weight: 500;
     letter-spacing: 0.25em;
     text-transform: uppercase;
-    color: rgba(74, 28, 47, 0.45);
-    border-bottom: 1px solid rgba(196, 120, 143, 0.2);
+    color: color-mix(in srgb, var(--wine) 45%, transparent);
+    border-bottom: 1px solid color-mix(in srgb, var(--rose) 20%, transparent);
     padding-bottom: 1.25rem;
     margin-bottom: 2rem;
 }
@@ -824,11 +827,11 @@ defineOptions({ layout: PublicLayout });
     align-items: flex-start;
     gap: 1rem;
     padding: 0.85rem 0;
-    border-bottom: 1px solid rgba(196, 120, 143, 0.08);
+    border-bottom: 1px solid color-mix(in srgb, var(--rose) 8%, transparent);
     font-weight: 200;
     font-size: 0.9rem;
     line-height: 1.7;
-    color: rgba(74, 28, 47, 0.8);
+    color: color-mix(in srgb, var(--wine) 80%, transparent);
 }
 .checklist li:last-child {
     border-bottom: none;
@@ -843,12 +846,12 @@ defineOptions({ layout: PublicLayout });
 .checklist-footer {
     margin-top: 1.5rem;
     padding-top: 1.25rem;
-    border-top: 1px solid rgba(196, 120, 143, 0.15);
+    border-top: 1px solid color-mix(in srgb, var(--rose) 15%, transparent);
     font-size: 0.65rem;
     font-weight: 500;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-    color: rgba(74, 28, 47, 0.5);
+    color: color-mix(in srgb, var(--wine) 50%, transparent);
     text-align: center;
     line-height: 1.8;
 }
@@ -869,7 +872,7 @@ defineOptions({ layout: PublicLayout });
     inset: 0;
     background: radial-gradient(
         ellipse 70% 60% at 50% 100%,
-        rgba(196, 120, 143, 0.12) 0%,
+        color-mix(in srgb, var(--rose) 12%, transparent) 0%,
         transparent 70%
     );
     pointer-events: none;
@@ -893,28 +896,29 @@ defineOptions({ layout: PublicLayout });
 .footer-cta p {
     font-weight: 200;
     font-size: 0.95rem;
-    color: rgba(245, 232, 236, 0.6);
+    color: color-mix(in srgb, var(--blush) 60%, transparent);
     max-width: 520px;
     margin: 0 auto 3rem;
     line-height: 1.9;
 }
 .btn-primary {
     display: inline-block;
-    border: 1px solid var(--rose);
+    border: 1px solid var(--link);
+    background: var(--link);
     padding: 1rem 3rem;
     font-weight: 300;
     font-size: 0.7rem;
     letter-spacing: 0.3em;
     text-transform: uppercase;
-    color: var(--rose);
+    color: #fff;
     text-decoration: none;
     transition:
         color 0.35s,
         background 0.35s;
 }
 .btn-primary:hover {
-    color: #fff;
-    background: var(--rose);
+    color: var(--wine);
+    background: var(--light);
 }
 
 /* ─────────────────────────────────────── */

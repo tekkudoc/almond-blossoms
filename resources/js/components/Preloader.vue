@@ -57,11 +57,12 @@ onUnmounted(() => {
                 <div
                     class="flex flex-col items-center text-center text-brand-wine"
                 >
-                    <!-- Swirly Monogram remains cursive (Lavishly Yours) -->
-                    <span
-                        class="mb-4 font-serif text-7xl leading-none font-light tracking-tighter italic md:text-9xl"
-                        >AB</span
-                    >
+                    <!-- Client logo: AB monogram with floral flourishes -->
+                    <img
+                        src="/images/logo/logo-mark.svg"
+                        alt=""
+                        class="mb-6 h-40 w-auto md:h-56"
+                    />
 
                     <!-- Brand Name: Changed to font-sans (Georgia) for luxury magazine feel -->
                     <span

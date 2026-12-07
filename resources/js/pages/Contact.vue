@@ -519,7 +519,7 @@ watch(
                     <button
                         type="submit"
                         :disabled="form.processing"
-                        class="w-full bg-brand-wine px-12 py-4 text-xs font-semibold tracking-[0.2em] text-brand-light uppercase shadow-xl transition-all duration-400 hover:bg-brand-rose hover:shadow-2xl disabled:opacity-50 sm:w-auto"
+                        class="w-full bg-brand-link px-12 py-4 text-xs font-semibold tracking-[0.2em] text-white uppercase shadow-xl transition-all duration-400 hover:bg-brand-wine hover:shadow-2xl disabled:opacity-50 sm:w-auto"
                     >
                         {{ form.processing ? 'Sending...' : 'Submit Inquiry' }}
                     </button>

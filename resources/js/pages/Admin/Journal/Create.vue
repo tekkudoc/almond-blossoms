@@ -12,7 +12,6 @@ import {
     Settings2,
     UploadCloud,
     Calendar,
-    Pen,
 } from 'lucide-vue-next';
 
 defineOptions({ layout: AppLayout });
@@ -146,7 +145,11 @@ const handleImageUpload = (e) => {
                                 class="h-1 w-1 rounded-full bg-brand-rose/50"
                             ></div>
                             <div class="flex items-center gap-2">
-                                <Pen class="h-3.5 w-3.5" />
+                                <img
+                                    src="/images/about/judith-avatar.jpg"
+                                    alt=""
+                                    class="h-5 w-5 rounded-full object-cover"
+                                />
                                 <span
                                     class="text-[0.65rem] font-semibold tracking-widest uppercase"
                                     >Judith</span
@@ -358,7 +361,7 @@ const handleImageUpload = (e) => {
 }
 .editor-wrapper .ql-toolbar.ql-snow {
     border: none !important;
-    border-bottom: 1px solid rgba(205, 159, 174, 0.4) !important;
+    border-bottom: 1px solid color-mix(in srgb, var(--color-brand-rose) 40%, transparent) !important;
     background-color: transparent;
     padding: 0 0 16px 0;
     margin-bottom: 32px;
@@ -373,7 +376,7 @@ const handleImageUpload = (e) => {
     font-family: 'Montserrat', sans-serif;
     font-weight: 300;
     font-size: 1.15rem;
-    color: #3d0d1c;
+    color: var(--color-brand-dark);
     line-height: 1.9;
 }
 .editor-wrapper .ql-editor.ql-blank::before {
@@ -388,7 +391,7 @@ const handleImageUpload = (e) => {
 .editor-wrapper .ql-editor h1,
 .editor-wrapper .ql-editor h2 {
     font-family: 'Cormorant Garamond', serif;
-    color: #5a182c;
+    color: var(--color-brand-wine);
     font-weight: 400;
     margin-top: 3rem;
     margin-bottom: 1.5rem;
@@ -400,7 +403,7 @@ const handleImageUpload = (e) => {
 .editor-wrapper .ql-editor h2 {
     font-size: 2.25rem;
     line-height: 1.2;
-    border-bottom: 1px solid rgba(205, 159, 174, 0.2);
+    border-bottom: 1px solid color-mix(in srgb, var(--color-brand-rose) 20%, transparent);
     padding-bottom: 0.5rem;
 }
 .editor-wrapper .ql-editor blockquote {
@@ -409,11 +412,11 @@ const handleImageUpload = (e) => {
     font-family: 'Cormorant Garamond', serif;
     font-style: italic;
     font-size: 1.75rem;
-    color: #5a182c;
+    color: var(--color-brand-wine);
     margin: 3rem 0;
     text-align: center;
     position: relative;
-    background: rgba(245, 230, 232, 0.3);
+    background: color-mix(in srgb, var(--color-brand-light) 25%, transparent);
     border-radius: 4px;
 }
 .editor-wrapper .ql-editor blockquote::before {
@@ -423,7 +426,7 @@ const handleImageUpload = (e) => {
     left: 50%;
     transform: translateX(-50%);
     font-size: 4rem;
-    color: rgba(205, 159, 174, 0.3);
+    color: color-mix(in srgb, var(--color-brand-rose) 30%, transparent);
     font-family: serif;
     line-height: 1;
 }
@@ -431,10 +434,10 @@ const handleImageUpload = (e) => {
 .editor-wrapper .ql-snow .ql-picker.ql-expanded .ql-picker-label .ql-stroke,
 .editor-wrapper .ql-snow .ql-toolbar button:hover .ql-stroke,
 .editor-wrapper .ql-snow .ql-toolbar button.ql-active .ql-stroke {
-    stroke: #5a182c !important;
+    stroke: var(--color-brand-wine) !important;
 }
 .editor-wrapper .ql-snow .ql-toolbar button:hover .ql-fill,
 .editor-wrapper .ql-snow .ql-toolbar button.ql-active .ql-fill {
-    fill: #5a182c !important;
+    fill: var(--color-brand-wine) !important;
 }
 </style>

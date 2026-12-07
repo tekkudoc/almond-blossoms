@@ -125,7 +125,7 @@ const faqs = [
                     class="image-reveal relative aspect-[16/9] w-full overflow-hidden rounded-sm bg-brand-light shadow-xl md:aspect-[21/9]"
                 >
                     <img
-                        src="https://images.unsplash.com/photo-1510076857177-7470076d4098?q=80&w=2000&auto=format&fit=crop"
+                        src="/images/about/hero.jpg"
                         class="h-full w-full object-cover"
                         alt="Beautiful landscape setup"
                     />
@@ -147,7 +147,7 @@ const faqs = [
                             class="img-zoom-container aspect-[2/3] w-full overflow-hidden rounded-sm shadow-2xl"
                         >
                             <img
-                                src="https://www.almond-blossoms.com/wp-content/uploads/bb-plugin/cache/19-DSC_5032-Edit-portrait-f03f9cac6fa0383784cd3ebf074d1d54-612c9e2460643.jpg"
+                                src="/images/about/judith-portrait.jpg"
                                 alt="Portrait of Judith"
                                 class="img-zoom h-full w-full object-cover"
                             />
@@ -302,7 +302,7 @@ const faqs = [
                     >
                         <div class="relative h-full w-full overflow-hidden">
                             <img
-                                src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=800&auto=format&fit=crop"
+                                src="/images/about/planning-hour.jpg"
                                 class="h-full w-full object-cover contrast-125 filter transition-transform duration-[2000ms] group-hover:scale-105"
                                 alt="Planning Session"
                             />
@@ -404,7 +404,7 @@ const faqs = [
                             </p>
                             <Link
                                 href="/contact"
-                                class="inline-block rounded-sm bg-brand-rose px-10 py-5 text-sm font-semibold tracking-[0.15em] text-brand-dark uppercase shadow-lg transition-all duration-400 hover:bg-brand-blush hover:text-brand-wine"
+                                class="inline-block rounded-sm bg-brand-link px-10 py-5 text-sm font-semibold tracking-[0.15em] text-white uppercase shadow-lg transition-all duration-400 hover:bg-brand-blush hover:text-brand-wine"
                             >
                                 Book Your Call
                             </Link>

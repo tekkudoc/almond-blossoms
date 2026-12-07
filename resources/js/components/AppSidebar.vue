@@ -18,6 +18,7 @@ import {
     SidebarMenuItem,
 } from '@/components/ui/sidebar';
 
+import LogoMonogram from '@/components/LogoMonogram.vue';
 import NavMain from '@/components/NavMain.vue';
 import NavUser from '@/components/NavUser.vue';
 import NavFooter from '@/components/NavFooter.vue';
@@ -49,8 +50,8 @@ const footerNavItems: NavItem[] = [
                 <SidebarMenuItem>
                     <SidebarMenuButton size="lg" as-child class="transition-colors hover:bg-brand-wine/50">
                         <Link :href="dashboard()" class="flex items-center gap-3">
-                            <div class="flex aspect-square size-8 items-center justify-center rounded-sm bg-brand-rose text-brand-dark">
-                                <span class="font-serif text-xs font-bold italic">AB</span>
+                            <div class="flex aspect-square size-8 items-center justify-center rounded-sm bg-brand-blush text-brand-subheading">
+                                <LogoMonogram class="h-5 w-auto" />
                             </div>
                             <div class="grid flex-1 text-left text-sm leading-tight">
                                 <span class="truncate font-serif text-lg font-semibold text-brand-blush">Almond-Blossoms</span>
@@ -77,12 +78,12 @@ const footerNavItems: NavItem[] = [
 
 <style>
 /* Keep all your existing styles unchanged */
-[data-sidebar='menu-button'] { color: #cd9fae !important; transition: all 0.3s ease; }
-[data-sidebar='menu-button'] svg { color: #a27681 !important; transition: all 0.3s ease; }
+[data-sidebar='menu-button'] { color: var(--color-brand-rose) !important; transition: all 0.3s ease; }
+[data-sidebar='menu-button'] svg { color: var(--color-brand-mauve) !important; transition: all 0.3s ease; }
 [data-sidebar='menu-button']:hover,
-[data-sidebar='menu-button'][data-active='true'] { background-color: #5a182c !important; color: #fdfafb !important; }
+[data-sidebar='menu-button'][data-active='true'] { background-color: var(--color-brand-wine) !important; color: var(--color-brand-blush) !important; }
 [data-sidebar='menu-button']:hover svg,
-[data-sidebar='menu-button'][data-active='true'] svg { color: #cd9fae !important; }
-:root { --sidebar-background: #3d0d1c !important; --sidebar-border: rgba(205, 159, 174, 0.1) !important; }
+[data-sidebar='menu-button'][data-active='true'] svg { color: var(--color-brand-rose) !important; }
+:root { --sidebar-background: var(--color-brand-dark) !important; --sidebar-border: color-mix(in srgb, var(--color-brand-rose) 10%, transparent) !important; }
 .sidebar-menu-button { font-family: 'Montserrat', sans-serif; letter-spacing: 0.05em; }
 </style>

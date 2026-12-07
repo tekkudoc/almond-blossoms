@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { Form, Head } from '@inertiajs/vue3';
 import InputError from '@/components/InputError.vue';
+import LogoMonogram from '@/components/LogoMonogram.vue';
 import PasswordInput from '@/components/PasswordInput.vue';
 import TextLink from '@/components/TextLink.vue';
 import { Button } from '@/components/ui/button';
@@ -189,9 +190,7 @@ const inputClasses =
                 <div
                     class="mt-20 flex justify-center border-t border-brand-rose/10 pt-8 opacity-30"
                 >
-                    <span class="font-serif text-xl text-brand-wine italic"
-                        >AB</span
-                    >
+                    <LogoMonogram class="h-8 w-auto text-brand-wine" />
                 </div>
             </div>
         </div>

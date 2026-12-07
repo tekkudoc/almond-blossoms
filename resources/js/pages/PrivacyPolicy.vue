@@ -136,7 +136,7 @@ defineOptions({ layout: PublicLayout });
                     consent at any time by instructing us at
                     <a
                         href="mailto:hello@almond-blossoms.com"
-                        class="text-brand-rose underline hover:text-brand-wine"
+                        class="text-brand-link underline hover:text-brand-wine"
                         >hello@almond-blossoms.com</a
                     >.
                 </p>
@@ -283,7 +283,7 @@ defineOptions({ layout: PublicLayout });
                     our website. To do this please contact us at
                     <a
                         href="mailto:hello@almond-blossoms.com"
-                        class="text-brand-rose underline hover:text-brand-wine"
+                        class="text-brand-link underline hover:text-brand-wine"
                         >hello@almond-blossoms.com</a
                     >.
                 </p>
@@ -312,7 +312,7 @@ defineOptions({ layout: PublicLayout });
                     at
                     <a
                         href="mailto:hello@almond-blossoms.com"
-                        class="text-brand-rose underline hover:text-brand-wine"
+                        class="text-brand-link underline hover:text-brand-wine"
                         >hello@almond-blossoms.com</a
                     >.
                 </p>
@@ -329,6 +329,6 @@ defineOptions({ layout: PublicLayout });
     margin-right: 0.15em;
     line-height: 0.75;
     font-style: italic;
-    color: #cd9fae; /* brand-rose */
+    color: var(--color-brand-rose);
 }
 </style>

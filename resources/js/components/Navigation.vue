@@ -1,6 +1,7 @@
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue';
 import { Link } from '@inertiajs/vue3';
+import LogoMonogram from '@/components/LogoMonogram.vue';
 
 const isMobileMenuOpen = ref(false);
 
@@ -45,9 +46,7 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
             >
                 <!-- Logo -->
                 <Link href="/" class="group flex items-center gap-3">
-                    <span class="font-serif text-3xl text-brand-wine italic"
-                        >AB</span
-                    >
+                    <LogoMonogram class="h-11 w-auto text-brand-subheading lg:h-12" />
                     <div
                         class="flex flex-col border-l border-brand-rose pl-3 text-left"
                     >
@@ -67,12 +66,12 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
                 <nav class="hidden h-full items-center space-x-8 md:flex">
                     <Link
                         href="/"
-                        class="text-xs font-semibold tracking-[0.15em] text-brand-wine uppercase transition-colors hover:text-brand-rose"
+                        class="text-xs font-semibold tracking-[0.15em] text-brand-link uppercase transition-colors hover:text-brand-rose"
                         >Home</Link
                     >
                     <Link
                         href="/about"
-                        class="text-xs font-semibold tracking-[0.15em] text-brand-wine uppercase transition-colors hover:text-brand-rose"
+                        class="text-xs font-semibold tracking-[0.15em] text-brand-link uppercase transition-colors hover:text-brand-rose"
                         >Our Story</Link
                     >
 
@@ -80,7 +79,7 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
                     <div class="group relative flex h-full items-center">
                         <Link
                             href="/services"
-                            class="flex items-center gap-1 text-xs font-semibold tracking-[0.15em] text-brand-wine uppercase transition-colors hover:text-brand-rose"
+                            class="flex items-center gap-1 text-xs font-semibold tracking-[0.15em] text-brand-link uppercase transition-colors hover:text-brand-rose"
                         >
                             Services
                             <svg
@@ -107,7 +106,7 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
                             >
                                 <Link
                                     href="/wedding"
-                                    class="flex items-center justify-between border-b border-brand-rose/10 px-6 py-4 text-xs font-semibold tracking-[0.15em] text-brand-wine uppercase transition-colors hover:bg-brand-light hover:text-brand-rose"
+                                    class="flex items-center justify-between border-b border-brand-rose/10 px-6 py-4 text-xs font-semibold tracking-[0.15em] text-brand-link uppercase transition-colors hover:bg-brand-light hover:text-brand-rose"
                                 >
                                     Weddings
                                     <span
@@ -117,7 +116,7 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
                                 </Link>
                                 <Link
                                     href="/celebrations"
-                                    class="flex items-center justify-between border-b border-brand-rose/10 px-6 py-4 text-xs font-semibold tracking-[0.15em] text-brand-wine uppercase transition-colors hover:bg-brand-light hover:text-brand-rose"
+                                    class="flex items-center justify-between border-b border-brand-rose/10 px-6 py-4 text-xs font-semibold tracking-[0.15em] text-brand-link uppercase transition-colors hover:bg-brand-light hover:text-brand-rose"
                                 >
                                     Celebrations
                                     <span
@@ -128,7 +127,7 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
                                 <!-- ADDED: Event Creche -->
                                 <Link
                                     href="/creche"
-                                    class="flex items-center justify-between px-6 py-4 text-xs font-semibold tracking-[0.15em] text-brand-wine uppercase transition-colors hover:bg-brand-light hover:text-brand-rose"
+                                    class="flex items-center justify-between px-6 py-4 text-xs font-semibold tracking-[0.15em] text-brand-link uppercase transition-colors hover:bg-brand-light hover:text-brand-rose"
                                 >
                                     Event Creche
                                     <span
@@ -138,7 +137,7 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
                                 </Link>
                                 <Link
                                     href="/vendors"
-                                    class="flex items-center justify-between px-6 py-4 text-xs font-semibold tracking-[0.15em] text-brand-wine uppercase transition-colors hover:bg-brand-light hover:text-brand-rose"
+                                    class="flex items-center justify-between px-6 py-4 text-xs font-semibold tracking-[0.15em] text-brand-link uppercase transition-colors hover:bg-brand-light hover:text-brand-rose"
                                 >
                                     Vendors & Venues
                                     <span
@@ -152,12 +151,12 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
 
                     <Link
                         href="/journal"
-                        class="text-xs font-semibold tracking-[0.15em] text-brand-wine uppercase transition-colors hover:text-brand-rose"
+                        class="text-xs font-semibold tracking-[0.15em] text-brand-link uppercase transition-colors hover:text-brand-rose"
                         >Journal</Link
                     >
                     <Link
                         href="/contact"
-                        class="rounded-sm bg-brand-wine px-7 py-3.5 text-xs font-semibold tracking-[0.15em] text-brand-blush uppercase shadow-sm transition-all hover:bg-brand-rose hover:text-white"
+                        class="rounded-sm bg-brand-link px-7 py-3.5 text-xs font-semibold tracking-[0.15em] text-brand-blush uppercase shadow-sm transition-all hover:bg-brand-wine hover:text-white"
                         >Let's Chat</Link
                     >
                 </nav>
@@ -212,9 +211,7 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
                     class="flex items-center justify-between border-b border-brand-rose/20 px-8 py-6"
                 >
                     <div class="flex items-center gap-3">
-                        <span class="font-serif text-2xl text-brand-wine italic"
-                            >AB</span
-                        >
+                        <LogoMonogram class="h-9 w-auto text-brand-subheading" />
                         <div
                             class="flex flex-col border-l border-brand-rose pl-3 text-left"
                         >
@@ -255,13 +252,13 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
                     <Link
                         href="/"
                         @click="closeMenu"
-                        class="block border-b border-brand-rose/10 py-3 text-sm font-semibold tracking-[0.2em] text-brand-wine uppercase transition-colors hover:text-brand-rose"
+                        class="block border-b border-brand-rose/10 py-3 text-sm font-semibold tracking-[0.2em] text-brand-link uppercase transition-colors hover:text-brand-rose"
                         >Home</Link
                     >
                     <Link
                         href="/about"
                         @click="closeMenu"
-                        class="block border-b border-brand-rose/10 py-3 text-sm font-semibold tracking-[0.2em] text-brand-wine uppercase transition-colors hover:text-brand-rose"
+                        class="block border-b border-brand-rose/10 py-3 text-sm font-semibold tracking-[0.2em] text-brand-link uppercase transition-colors hover:text-brand-rose"
                         >Our Story</Link
                     >
 
@@ -269,7 +266,7 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
                         <Link
                             href="/services"
                             @click="closeMenu"
-                            class="flex items-center justify-between text-sm font-semibold tracking-[0.2em] text-brand-wine uppercase transition-colors hover:text-brand-rose"
+                            class="flex items-center justify-between text-sm font-semibold tracking-[0.2em] text-brand-link uppercase transition-colors hover:text-brand-rose"
                             >Services</Link
                         >
 
@@ -328,13 +325,13 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
                     <Link
                         href="/journal"
                         @click="closeMenu"
-                        class="block border-b border-brand-rose/10 py-3 text-sm font-semibold tracking-[0.2em] text-brand-wine uppercase transition-colors hover:text-brand-rose"
+                        class="block border-b border-brand-rose/10 py-3 text-sm font-semibold tracking-[0.2em] text-brand-link uppercase transition-colors hover:text-brand-rose"
                         >Journal</Link
                     >
                     <Link
                         href="/contact"
                         @click="closeMenu"
-                        class="mt-8 rounded-sm bg-brand-wine px-8 py-4 text-center text-xs font-semibold tracking-[0.2em] text-brand-blush uppercase transition-all hover:bg-brand-rose hover:text-white"
+                        class="mt-8 rounded-sm bg-brand-link px-8 py-4 text-center text-xs font-semibold tracking-[0.2em] text-brand-blush uppercase transition-all hover:bg-brand-wine hover:text-white"
                         >Let's Chat</Link
                     >
                 </nav>

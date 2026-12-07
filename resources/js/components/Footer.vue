@@ -2,6 +2,7 @@
 import { Link, usePage } from '@inertiajs/vue3';
 import { computed, ref, onMounted } from 'vue';
 import { Facebook, Instagram } from 'lucide-vue-next';
+import LogoMonogram from '@/components/LogoMonogram.vue';
 
 // Pull the global settings from the Laravel middleware
 const page = usePage();
@@ -56,14 +57,12 @@ const handleCookies = (accepted) => {
 
 <template>
     <footer
-        class="relative z-40 overflow-hidden bg-brand-dark pt-32 pb-12 text-brand-light"
+        class="relative z-40 overflow-hidden border-t border-brand-rose/30 bg-brand-petal pt-32 pb-12 text-brand-wine"
     >
         <!-- Background Watermark -->
-        <div
-            class="pointer-events-none absolute -right-20 -bottom-20 font-serif text-[20rem] leading-none text-brand-wine/40 italic select-none"
-        >
-            AB
-        </div>
+        <LogoMonogram
+            class="pointer-events-none absolute -right-20 -bottom-20 w-[28rem] text-brand-rose/25 select-none"
+        />
 
         <div class="relative z-10 mx-auto max-w-7xl px-6 lg:px-12">
             <div
@@ -72,12 +71,12 @@ const handleCookies = (accepted) => {
                 <!-- CTA Left -->
                 <div class="pr-0 lg:col-span-6 lg:pr-12">
                     <h2
-                        class="mb-8 font-serif text-6xl leading-none font-light text-brand-blush italic md:text-8xl"
+                        class="mb-8 font-serif text-6xl leading-none font-light text-brand-heading italic md:text-8xl"
                     >
                         Let's Chat.
                     </h2>
                     <p
-                        class="mb-12 max-w-md text-lg leading-relaxed font-light text-brand-light/70"
+                        class="mb-12 max-w-md text-lg leading-relaxed font-light text-brand-wine/75"
                     >
                         I would love to get to know you and hear more about your
                         dream wedding. A once-in-a-lifetime experience that is
@@ -88,18 +87,18 @@ const handleCookies = (accepted) => {
                     <div class="flex flex-col gap-10">
                         <Link
                             href="/contact"
-                            class="inline-block w-max rounded-sm bg-brand-rose px-10 py-5 text-sm font-semibold tracking-[0.15em] text-brand-dark uppercase shadow-lg transition-all duration-400 hover:bg-brand-blush hover:text-brand-wine"
+                            class="inline-block w-max rounded-sm bg-brand-link px-10 py-5 text-sm font-semibold tracking-[0.15em] text-white uppercase shadow-lg transition-all duration-400 hover:bg-brand-wine hover:text-white"
                         >
                             Get In Touch
                         </Link>
 
                         <!-- Clean Social Media Icons (Moved directly below the button) -->
-                        <div class="flex items-center gap-6 text-brand-light/80">
+                        <div class="flex items-center gap-6 text-brand-wine/70">
                             <a
                                 :href="instagramUrl"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                class="transition-all duration-300 hover:-translate-y-1 hover:text-brand-rose"
+                                class="transition-all duration-300 hover:-translate-y-1 hover:text-brand-link"
                                 aria-label="Instagram"
                             >
                                 <Instagram class="h-5 w-5" />
@@ -109,7 +108,7 @@ const handleCookies = (accepted) => {
                                 :href="facebookUrl"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                class="transition-all duration-300 hover:-translate-y-1 hover:text-brand-rose"
+                                class="transition-all duration-300 hover:-translate-y-1 hover:text-brand-link"
                                 aria-label="Facebook"
                             >
                                 <Facebook class="h-5 w-5" />
@@ -120,7 +119,7 @@ const handleCookies = (accepted) => {
                                 :href="pinterestUrl"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                class="transition-all duration-300 hover:-translate-y-1 hover:text-brand-rose"
+                                class="transition-all duration-300 hover:-translate-y-1 hover:text-brand-link"
                                 aria-label="Pinterest"
                             >
                                 <svg
@@ -144,38 +143,38 @@ const handleCookies = (accepted) => {
                     <!-- 1. Explore Links -->
                     <div>
                         <h4
-                            class="mb-8 border-b border-brand-wine pb-4 text-xs font-semibold tracking-[0.2em] text-brand-rose uppercase"
+                            class="mb-8 border-b border-brand-rose/40 pb-4 text-xs font-semibold tracking-[0.2em] text-brand-subheading uppercase"
                         >
                             Explore
                         </h4>
                         <ul
-                            class="space-y-4 text-sm font-light tracking-wide text-brand-light/80"
+                            class="space-y-4 text-sm font-light tracking-wide text-brand-wine/80"
                         >
                             <li>
                                 <Link
                                     href="/"
-                                    class="block transition-all duration-300 hover:pl-2 hover:text-brand-rose"
+                                    class="block transition-all duration-300 hover:pl-2 hover:text-brand-link"
                                 >Home</Link
                                 >
                             </li>
                             <li>
                                 <Link
                                     href="/about"
-                                    class="block transition-all duration-300 hover:pl-2 hover:text-brand-rose"
+                                    class="block transition-all duration-300 hover:pl-2 hover:text-brand-link"
                                 >Our Story</Link
                                 >
                             </li>
                             <li>
                                 <Link
                                     href="/services"
-                                    class="block transition-all duration-300 hover:pl-2 hover:text-brand-rose"
+                                    class="block transition-all duration-300 hover:pl-2 hover:text-brand-link"
                                 >Services</Link
                                 >
                             </li>
                             <li>
                                 <Link
                                     href="/journal"
-                                    class="block transition-all duration-300 hover:pl-2 hover:text-brand-rose"
+                                    class="block transition-all duration-300 hover:pl-2 hover:text-brand-link"
                                 >Journal</Link
                                 >
                             </li>
@@ -185,17 +184,17 @@ const handleCookies = (accepted) => {
                     <!-- 2. Dynamic Contact Details -->
                     <div>
                         <h4
-                            class="mb-8 border-b border-brand-wine pb-4 text-xs font-semibold tracking-[0.2em] text-brand-rose uppercase"
+                            class="mb-8 border-b border-brand-rose/40 pb-4 text-xs font-semibold tracking-[0.2em] text-brand-subheading uppercase"
                         >
                             Contact
                         </h4>
                         <ul
-                            class="space-y-4 text-sm font-light tracking-wide text-brand-light/80"
+                            class="space-y-4 text-sm font-light tracking-wide text-brand-wine/80"
                         >
                             <li>
                                 <a
                                     :href="'mailto:' + email"
-                                    class="inline-block max-w-full border-b border-transparent pb-1 break-all transition-colors hover:border-brand-rose hover:text-brand-rose"
+                                    class="inline-block max-w-full border-b border-transparent pb-1 break-all transition-colors hover:border-brand-link hover:text-brand-link"
                                 >
                                     {{ email }}
                                 </a>
@@ -203,13 +202,13 @@ const handleCookies = (accepted) => {
                             <li>
                                 <a
                                     :href="'tel:' + phone.replace(/\s+/g, '')"
-                                    class="inline-block border-b border-transparent pb-1 transition-colors hover:border-brand-rose hover:text-brand-rose"
+                                    class="inline-block border-b border-transparent pb-1 transition-colors hover:border-brand-link hover:text-brand-link"
                                 >
                                     {{ phone }}
                                 </a>
                             </li>
                             <li
-                                class="pt-6 font-serif text-lg text-brand-rose italic"
+                                class="pt-6 font-serif text-lg text-brand-mauve italic"
                             >
                                 {{ location }}
                             </li>
@@ -220,7 +219,7 @@ const handleCookies = (accepted) => {
 
             <!-- Bottom Copyright & Credits -->
             <div
-                class="flex flex-col items-center justify-between gap-6 border-t border-brand-wine/80 pt-8 text-xs font-semibold tracking-widest text-brand-light/40 uppercase lg:flex-row lg:gap-0"
+                class="flex flex-col items-center justify-between gap-6 border-t border-brand-rose/30 pt-8 text-xs font-semibold tracking-widest text-brand-wine/55 uppercase lg:flex-row lg:gap-0"
             >
                 <div
                     class="flex flex-col items-center gap-2 text-center md:flex-row md:gap-6 md:text-left"
@@ -238,7 +237,7 @@ const handleCookies = (accepted) => {
                         href="https://teveer.tech/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        class="border-b border-transparent pb-0.5 text-brand-rose transition-colors duration-300 hover:border-brand-rose hover:text-white"
+                        class="border-b border-transparent pb-0.5 text-brand-link transition-colors duration-300 hover:border-brand-link hover:text-brand-wine"
                     >
                         Teveer Tech
                     </a>
@@ -247,12 +246,12 @@ const handleCookies = (accepted) => {
                 <div class="flex space-x-8">
                     <Link
                         href="/privacy-policy"
-                        class="transition-colors hover:text-brand-rose"
+                        class="transition-colors hover:text-brand-link"
                     >Privacy Policy</Link
                     >
                     <Link
                         href="/terms-and-conditions"
-                        class="transition-colors hover:text-brand-rose"
+                        class="transition-colors hover:text-brand-link"
                     >Terms & Conditions</Link
                     >
                 </div>
@@ -301,7 +300,7 @@ const handleCookies = (accepted) => {
                     </button>
                     <button
                         @click="handleCookies(true)"
-                        class="flex-1 rounded-sm bg-brand-rose px-8 py-3 text-xs font-semibold tracking-widest text-brand-dark uppercase shadow-md transition-colors hover:bg-brand-light lg:flex-none"
+                        class="flex-1 rounded-sm bg-brand-link px-8 py-3 text-xs font-semibold tracking-widest text-white uppercase shadow-md transition-colors hover:bg-brand-blush hover:text-brand-wine lg:flex-none"
                     >
                         Accept All
                     </button>

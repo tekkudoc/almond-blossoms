@@ -32,7 +32,7 @@ const splitTitle = (title) => {
         >
             <div class="absolute inset-0 h-full w-full">
                 <img
-                    src="https://images.unsplash.com/photo-1605744435823-b88e4e9bc044?q=80&w=2000&auto=format&fit=crop"
+                    src="/images/celebrations/hero.jpg"
                     alt="Luxury Event Setup"
                     class="h-full w-full object-cover object-center"
                 />
@@ -206,7 +206,7 @@ const splitTitle = (title) => {
                         </p>
                         <Link
                             href="/contact"
-                            class="inline-block rounded-sm bg-brand-rose px-10 py-5 text-sm font-semibold tracking-[0.15em] text-brand-dark uppercase shadow-lg transition-all duration-400 hover:bg-brand-blush hover:text-brand-wine"
+                            class="inline-block rounded-sm bg-brand-link px-10 py-5 text-sm font-semibold tracking-[0.15em] text-white uppercase shadow-lg transition-all duration-400 hover:bg-brand-blush hover:text-brand-wine"
                         >
                             Say Hello
                         </Link>

@@ -47,20 +47,27 @@ const formatEventType = (type) => {
         <div
             class="mb-12 flex flex-col items-start justify-between gap-6 md:flex-row md:items-end"
         >
-            <div>
-                <span
-                    class="mb-4 block w-max border-b border-brand-rose/30 pb-2 text-xs font-semibold tracking-[0.25em] text-brand-rose uppercase"
-                >
-                    {{ currentDate }}
-                </span>
-                <h1
-                    class="font-serif text-5xl leading-tight text-brand-wine md:text-6xl"
-                >
-                    Good morning,
-                    <span class="font-light text-brand-mauve italic"
-                        >Judith.</span
+            <div class="flex items-end gap-6">
+                <img
+                    src="/images/about/judith-avatar.jpg"
+                    alt="Judith"
+                    class="hidden h-20 w-20 shrink-0 rounded-full object-cover shadow-md ring-2 ring-brand-rose/30 sm:block"
+                />
+                <div>
+                    <span
+                        class="mb-4 block w-max border-b border-brand-rose/30 pb-2 text-xs font-semibold tracking-[0.25em] text-brand-rose uppercase"
                     >
-                </h1>
+                        {{ currentDate }}
+                    </span>
+                    <h1
+                        class="font-serif text-5xl leading-tight text-brand-wine md:text-6xl"
+                    >
+                        Good morning,
+                        <span class="font-light text-brand-mauve italic"
+                            >Judith.</span
+                        >
+                    </h1>
+                </div>
             </div>
 
             <!-- Quick Actions -->

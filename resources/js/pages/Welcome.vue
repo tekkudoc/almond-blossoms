@@ -23,7 +23,7 @@ import { Head, Link } from '@inertiajs/vue3';
         >
             <div class="absolute inset-0 h-full w-full">
                 <img
-                    src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=2070&auto=format&fit=crop"
+                    src="/images/home/hero.jpg"
                     alt="Luxurious Wedding Reception"
                     class="h-full w-full object-cover object-center"
                 />
@@ -54,7 +54,7 @@ import { Head, Link } from '@inertiajs/vue3';
 
                 <Link
                     href="/services"
-                    class="mt-8 inline-block rounded-sm border border-brand-wine bg-brand-wine/80 px-10 py-4 text-sm font-semibold tracking-[0.15em] text-white uppercase shadow-xl backdrop-blur-md transition-all duration-600 hover:-translate-y-1 hover:border-brand-blush hover:bg-brand-blush hover:text-brand-wine hover:shadow-2xl"
+                    class="mt-8 inline-block rounded-sm border border-brand-link bg-brand-link/85 px-10 py-4 text-sm font-semibold tracking-[0.15em] text-white uppercase shadow-xl backdrop-blur-md transition-all duration-600 hover:-translate-y-1 hover:border-brand-blush hover:bg-brand-blush hover:text-brand-wine hover:shadow-2xl"
                     style="animation-delay: 4.8s"
                 >
                     Discover Our Services
@@ -150,6 +150,11 @@ import { Head, Link } from '@inertiajs/vue3';
                     <div
                         class="absolute right-0 bottom-0 flex max-w-xs translate-y-2 transform flex-col items-center bg-brand-blush/90 p-6 text-center backdrop-blur-md transition-transform duration-1000 group-hover:translate-y-0 md:right-8 md:bottom-8 lg:p-8"
                     >
+                        <img
+                            src="/images/about/judith-avatar.jpg"
+                            alt="Judith, Founder & Lead Planner"
+                            class="mb-4 h-20 w-20 rounded-full object-cover shadow-lg ring-4 ring-white/80 lg:h-24 lg:w-24"
+                        />
                         <p
                             class="mb-2 text-[0.65rem] font-semibold tracking-[0.25em] text-brand-wine uppercase"
                         >
@@ -186,7 +191,7 @@ import { Head, Link } from '@inertiajs/vue3';
                     class="group relative flex-1 overflow-hidden rounded-sm bg-brand-dark transition-all duration-[800ms] ease-in-out hover:w-[50%] md:w-1/3 md:flex-none md:rounded-none"
                 >
                     <img
-                        src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop"
+                        src="/images/home/curated-weddings.jpg"
                         alt="Wedding Planning"
                         class="absolute inset-0 h-full w-full scale-100 object-cover opacity-60 transition-opacity duration-[800ms] group-hover:scale-105 group-hover:opacity-80"
                     />
@@ -228,7 +233,7 @@ import { Head, Link } from '@inertiajs/vue3';
                     class="group relative flex-1 overflow-hidden rounded-sm bg-brand-dark transition-all duration-[800ms] ease-in-out hover:w-[50%] md:w-1/3 md:flex-none md:rounded-none"
                 >
                     <img
-                        src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?q=80&w=1200&auto=format&fit=crop"
+                        src="/images/home/curated-celebrations.jpg"
                         alt="Luxury Events"
                         class="absolute inset-0 h-full w-full scale-100 object-cover opacity-60 transition-opacity duration-[800ms] group-hover:scale-105 group-hover:opacity-80"
                     />
@@ -269,7 +274,7 @@ import { Head, Link } from '@inertiajs/vue3';
                     class="group relative flex-1 overflow-hidden rounded-sm bg-brand-dark transition-all duration-[800ms] ease-in-out hover:w-[50%] md:w-1/3 md:flex-none md:rounded-none"
                 >
                     <img
-                        src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?q=80&w=1200&auto=format&fit=crop"
+                        src="/images/home/curated-creche.jpg"
                         alt="Events Creche"
                         class="absolute inset-0 h-full w-full scale-100 object-cover opacity-60 transition-opacity duration-[800ms] group-hover:scale-105 group-hover:opacity-80"
                     />

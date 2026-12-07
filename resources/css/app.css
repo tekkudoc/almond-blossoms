@@ -1,13 +1,17 @@
 @import "tailwindcss";
 
 @theme {
-    /* Custom Brand Colors */
-    --color-brand-blush: #Fdfafb;
-    --color-brand-light: #F5E6E8;
-    --color-brand-rose: #CD9FAE;
-    --color-brand-mauve: #A27681;
-    --color-brand-wine: #5A182C;
-    --color-brand-dark: #3d0d1c;
+    /* Brand colours — client palette (Almond-Blossoms colour code note) */
+    --color-brand-blush: #FDFAFB;      /* page canvas (near white) */
+    --color-brand-petal: #F7EAEF;      /* footer */
+    --color-brand-light: #D3C1C8;      /* section backgrounds */
+    --color-brand-rose: #BC95A4;       /* background accent, dividers, eyebrows */
+    --color-brand-mauve: #976473;      /* deep background accent, secondary text */
+    --color-brand-wine: #590A2F;       /* logo dark: body text, dark sections */
+    --color-brand-dark: #3A061E;       /* darker shade of the logo colour, overlays */
+    --color-brand-heading: #9E3A58;    /* main headings */
+    --color-brand-subheading: #AB1A5D; /* subheadings, logo monogram */
+    --color-brand-link: #AB1A5D;       /* link buttons and link texts (logo magenta; #C64CBE from the note clashed) */
 
     /* Custom Fonts for the New Brand Identity */
     --font-sans: "Georgia", serif; /* Body text is now Georgia */
@@ -136,8 +140,8 @@
     .menu-list-item { transition: all 0.4s ease; }
     .menu-list-item:hover {
         padding-left: 1rem;
-        color: var(--color-brand-wine);
-        background-color: rgba(205, 159, 174, 0.05);
+        color: var(--color-brand-link);
+        background-color: color-mix(in srgb, var(--color-brand-rose) 5%, transparent);
     }
 
     .input-line {
@@ -159,5 +163,22 @@
         line-height: 0.8;
         font-style: italic;
         color: var(--color-brand-rose);
+    }
+}
+
+/* --- Heading colours ---
+   Headings that use the default text colour pick up the client's heading
+   colours; headings on photos or dark sections keep their own colour.
+   Lives in the utilities layer so hover:/group-hover: variants still win. */
+@layer utilities {
+    :is(h1, h2).text-brand-wine {
+        color: var(--color-brand-heading);
+    }
+    :is(h3, h4, h5, h6).text-brand-wine {
+        color: var(--color-brand-subheading);
+    }
+    /* italic accent words inside headings, e.g. "Meet Judith." */
+    :is(h1, h2, h3).text-brand-wine :is(.text-brand-mauve, .text-brand-rose) {
+        color: var(--color-brand-subheading);
     }
 }

@@ -135,7 +135,7 @@ const archivePosts = computed(() =>
                         </p>
                         <Link
                             :href="`/journal/${featuredPost.slug}`"
-                            class="inline-flex items-center gap-4 text-xs font-semibold tracking-widest text-brand-wine uppercase transition-colors hover:text-brand-rose"
+                            class="inline-flex items-center gap-4 text-xs font-semibold tracking-widest text-brand-link uppercase transition-colors hover:text-brand-rose"
                         >
                             <span>Read Story</span>
                             <div

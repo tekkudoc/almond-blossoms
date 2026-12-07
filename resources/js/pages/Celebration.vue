@@ -278,7 +278,7 @@ defineOptions({
 
                         <Link
                             href="/contact"
-                            class="inline-block rounded-sm bg-brand-rose px-10 py-5 text-sm font-semibold tracking-[0.15em] text-brand-dark uppercase shadow-lg transition-all duration-400 hover:bg-brand-blush hover:text-brand-wine"
+                            class="inline-block rounded-sm bg-brand-link px-10 py-5 text-sm font-semibold tracking-[0.15em] text-white uppercase shadow-lg transition-all duration-400 hover:bg-brand-blush hover:text-brand-wine"
                         >
                             Say Hello
                         </Link>

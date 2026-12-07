@@ -78,7 +78,7 @@ defineOptions({ layout: PublicLayout });
                         </h2>
                         <Link
                             href="/wedding"
-                            class="group mt-4 inline-flex items-center gap-4 text-xs tracking-widest text-brand-wine uppercase transition-colors hover:text-brand-rose"
+                            class="group mt-4 inline-flex items-center gap-4 text-xs tracking-widest text-brand-link uppercase transition-colors hover:text-brand-rose"
                         >
                             <span>About Weddings</span>
                             <div

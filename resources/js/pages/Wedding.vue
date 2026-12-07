@@ -115,7 +115,7 @@ defineOptions({
                             class="img-zoom-container group aspect-[3/4] w-full overflow-hidden rounded-sm shadow-2xl"
                         >
                             <img
-                                src="https://images.unsplash.com/photo-1768594266694-5e09d0dd308d?q=80&w=1000&auto=format&fit=crop"
+                                src="/images/wedding/full-planning.jpg"
                                 alt="Full Day Planning"
                                 class="img-zoom h-full w-full object-cover"
                             />
@@ -252,7 +252,7 @@ defineOptions({
                             </div>
                             <Link
                                 href="/contact"
-                                class="inline-block rounded-sm bg-brand-wine px-8 py-4 text-xs font-semibold tracking-widest text-brand-blush uppercase shadow-xl transition-all hover:bg-brand-rose hover:text-white"
+                                class="inline-block rounded-sm bg-brand-link px-8 py-4 text-xs font-semibold tracking-widest text-brand-blush uppercase shadow-xl transition-all hover:bg-brand-wine hover:text-white"
                             >
                                 Schedule a Consultation Call
                             </Link>
@@ -377,7 +377,7 @@ defineOptions({
                             </p>
                             <Link
                                 href="/contact"
-                                class="inline-block rounded-sm border border-brand-wine bg-transparent px-8 py-4 text-xs font-semibold tracking-widest text-brand-wine uppercase transition-all hover:bg-brand-wine hover:text-white"
+                                class="inline-block rounded-sm border border-brand-link bg-transparent px-8 py-4 text-xs font-semibold tracking-widest text-brand-link uppercase transition-all hover:bg-brand-link hover:text-white"
                             >
                                 Find Out More
                             </Link>
@@ -390,9 +390,9 @@ defineOptions({
                             class="img-zoom-container group aspect-[3/4] w-full overflow-hidden rounded-sm shadow-2xl"
                         >
                             <img
-                                src="https://images.unsplash.com/photo-1708601420996-44e883ea1be2?q=80&w=1000&auto=format&fit=crop"
+                                src="/images/wedding/partial-planning.jpg"
                                 alt="Three Months Coordination"
-                                class="img-zoom h-full w-full object-cover"
+                                class="img-zoom h-full w-full object-cover object-[80%_center]"
                             />
                         </div>
                     </div>
@@ -414,7 +414,7 @@ defineOptions({
                             class="img-zoom-container group aspect-[3/4] w-full overflow-hidden rounded-sm shadow-2xl"
                         >
                             <img
-                                src="https://images.unsplash.com/photo-1639291499476-c784e4fff4b1?q=80&w=1000&auto=format&fit=crop"
+                                src="/images/wedding/on-the-day.jpg"
                                 alt="On The Day Management"
                                 class="img-zoom h-full w-full object-cover"
                             />
@@ -511,7 +511,7 @@ defineOptions({
                             </p>
                             <Link
                                 href="/contact"
-                                class="inline-block rounded-sm bg-brand-wine px-8 py-4 text-xs font-semibold tracking-widest text-brand-blush uppercase shadow-xl transition-all hover:bg-brand-rose hover:text-white"
+                                class="inline-block rounded-sm bg-brand-link px-8 py-4 text-xs font-semibold tracking-widest text-brand-blush uppercase shadow-xl transition-all hover:bg-brand-wine hover:text-white"
                             >
                                 Check Availability
                             </Link>

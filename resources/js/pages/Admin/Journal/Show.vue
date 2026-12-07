@@ -38,8 +38,13 @@ defineProps({
             >
                 {{ post.title }}
             </h1>
-            <div class="mt-8 flex items-center justify-center gap-6">
-                <div class="flex flex-col text-center">
+            <div class="mt-8 flex items-center justify-center gap-4">
+                <img
+                    src="/images/about/judith-avatar.jpg"
+                    alt="Judith, Founder & Lead Planner"
+                    class="h-12 w-12 rounded-full object-cover shadow-md ring-2 ring-brand-rose/40"
+                />
+                <div class="flex flex-col text-left">
                     <span
                         class="text-xs font-semibold tracking-widest text-brand-wine uppercase"
                         >Words by Judith</span
@@ -82,6 +87,11 @@ defineProps({
             <!-- Signature Block -->
             <div class="mt-20 border-t border-brand-rose/20 pt-12">
                 <div class="mb-12 flex items-center gap-6">
+                    <img
+                        src="/images/about/judith-avatar.jpg"
+                        alt="Judith, Founder & Lead Planner"
+                        class="h-20 w-20 shrink-0 rounded-full object-cover shadow-lg ring-4 ring-brand-light"
+                    />
                     <div
                         class="-rotate-2 font-signature text-6xl leading-none text-brand-rose/90"
                     >
@@ -111,7 +121,7 @@ defineProps({
 .prose-custom h1,
 .prose-custom h2 {
     font-family: 'Cormorant Garamond', serif;
-    color: #5a182c;
+    color: var(--color-brand-heading);
     font-size: 2.5rem;
     margin-top: 3rem;
     margin-bottom: 1.5rem;
@@ -120,18 +130,18 @@ defineProps({
     font-family: 'Cormorant Garamond', serif;
     font-style: italic;
     font-size: 1.75rem;
-    color: #5a182c;
+    color: var(--color-brand-subheading);
     margin-top: 2rem;
     margin-bottom: 1rem;
 }
 .prose-custom blockquote {
     text-align: center;
     padding: 3rem 2rem;
-    background: rgba(245, 230, 232, 0.5); /* brand-light */
+    background: color-mix(in srgb, var(--color-brand-light) 40%, transparent);
     font-family: 'Cormorant Garamond', serif;
     font-style: italic;
     font-size: 2rem;
-    color: #5a182c;
+    color: var(--color-brand-wine);
     margin: 4rem 0;
     border-radius: 4px;
 }
