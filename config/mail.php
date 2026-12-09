@@ -115,4 +115,16 @@ return [
         'name' => env('MAIL_FROM_NAME', env('APP_NAME', 'Laravel')),
     ],
 
+    /*
+    |--------------------------------------------------------------------------
+    | Inquiry Notifications
+    |--------------------------------------------------------------------------
+    |
+    | New contact form inquiries are emailed to this address. It defaults to
+    | the global "from" address above.
+    |
+    */
+
+    'inquiry_to' => env('MAIL_INQUIRY_TO', env('MAIL_FROM_ADDRESS', 'hello@example.com')),
+
 ];

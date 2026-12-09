@@ -2,14 +2,17 @@
 
 namespace App\Http\Controllers;
 
+use App\Mail\NewInquiry;
 use App\Models\Inquiry;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Mail;
+use Throwable;
 
 class ContactController extends Controller
 {
     public function store(Request $request)
     {
-        //dd($request->all());
+        // dd($request->all());
         $validated = $request->validate([
             'first_name' => 'required|string|max:255',
             'last_name' => 'required|string|max:255',
@@ -24,7 +27,7 @@ class ContactController extends Controller
             'message' => 'required|string',
         ]);
 
-        Inquiry::create([
+        $inquiry = Inquiry::create([
             'first_name' => $validated['first_name'],
             'last_name' => $validated['last_name'],
             'email' => $validated['email'],
@@ -38,6 +41,12 @@ class ContactController extends Controller
             'message' => $validated['message'],
         ]);
 
+        // The inquiry is already saved, so a mail failure shouldn't fail the request...
+        try {
+            Mail::to(config('mail.inquiry_to'))->send(new NewInquiry($inquiry));
+        } catch (Throwable $e) {
+            report($e);
+        }
 
         return redirect()->back()->with('success', 'Thank you. Your inquiry has been received.');
     }
