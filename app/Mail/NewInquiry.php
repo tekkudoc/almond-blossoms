@@ -49,7 +49,7 @@ class NewInquiry extends Mailable
             with: [
                 'name' => trim($inquiry->first_name.' '.$inquiry->last_name),
                 'summary' => [
-                    'Event' => $inquiry->event_type ?: 'Not specified',
+                    'Event' => $inquiry->eventTypeLabel() ?: 'Not specified',
                     'Date' => $this->formatEventDate($inquiry->event_date),
                     'Guests' => $inquiry->guest_numbers ?: 'Not specified',
                 ],

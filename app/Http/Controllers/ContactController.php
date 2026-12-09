@@ -6,6 +6,7 @@ use App\Mail\NewInquiry;
 use App\Models\Inquiry;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Mail;
+use Illuminate\Validation\Rule;
 use Throwable;
 
 class ContactController extends Controller
@@ -19,8 +20,8 @@ class ContactController extends Controller
             'email' => 'required|email|max:255',
             'phone' => 'required|string|max:50',
             'event_location' => 'required|string|max:255',
-            'event_type' => 'nullable|string|max:100',
-            'event_date' => 'nullable|string|max:100',
+            'event_type' => ['required', Rule::in(array_keys(Inquiry::EVENT_TYPES))],
+            'event_date' => 'nullable|date|after_or_equal:today',
             'guest_numbers' => 'nullable|string|max:100',
             'approximate_budget' => 'required|string|max:100',
             'found_us_via' => 'required|string|max:100',

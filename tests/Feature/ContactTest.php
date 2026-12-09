@@ -15,8 +15,8 @@ function inquiryPayload(array $overrides = []): array
         'email' => 'jane@example.com',
         'phone' => '07123 456789',
         'event_location' => 'London',
-        'event_type' => 'Wedding',
-        'event_date' => '2027-06-12',
+        'event_type' => 'wedding',
+        'event_date' => now()->addMonths(6)->toDateString(),
         'guest_numbers' => '120',
         'approximate_budget' => '£20,000',
         'found_us_via' => 'Instagram',
@@ -46,8 +46,37 @@ test('the inquiry email renders the inquiry details', function () {
         ->assertHasSubject('New inquiry from Jane Doe')
         ->assertSeeInHtml('jane@example.com')
         ->assertSeeInHtml('We would love your help planning our day.')
+        ->assertSeeInHtml('Bespoke Wedding')
+        ->assertDontSeeInHtml('>wedding<', false)
         ->assertSeeInHtml(route('inquiries.index'));
 });
+
+test('an inquiry without an event date is accepted', function () {
+    Mail::fake();
+
+    $this->post(route('contact.store'), inquiryPayload(['event_date' => '']))
+        ->assertRedirect()
+        ->assertSessionHasNoErrors();
+
+    expect(Inquiry::sole()->event_date)->toBeNull();
+});
+
+test('invalid inquiries are rejected with validation errors', function (array $overrides, string $field) {
+    Mail::fake();
+
+    $this->from(route('contact'))
+        ->post(route('contact.store'), inquiryPayload($overrides))
+        ->assertRedirect(route('contact'))
+        ->assertSessionHasErrors($field);
+
+    expect(Inquiry::count())->toBe(0);
+    Mail::assertNothingSent();
+})->with([
+    'missing event type' => [['event_type' => ''], 'event_type'],
+    'unknown event type' => [['event_type' => 'birthday'], 'event_type'],
+    'free text event date' => [['event_date' => 'next June'], 'event_date'],
+    'past event date' => [['event_date' => '2020-01-01'], 'event_date'],
+]);
 
 test('the inquiry is still saved when the email fails to send', function () {
     Mail::shouldReceive('to')->andThrow(new RuntimeException('SMTP down'));
