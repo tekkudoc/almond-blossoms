@@ -1,29 +1,23 @@
 <x-mail::message>
-# New inquiry
+<x-mail::eyebrow>New inquiry</x-mail::eyebrow>
 
-{{ $inquiry->first_name }} {{ $inquiry->last_name }} has sent an inquiry through the website.
+# {{ $name }} would love to work with you
 
-<x-mail::table>
-| | |
-|:--|:--|
-| **Name** | {{ $inquiry->first_name }} {{ $inquiry->last_name }} |
-| **Email** | {{ $inquiry->email }} |
-| **Phone** | {{ $inquiry->phone }} |
-| **Event type** | {{ $inquiry->event_type ?: '—' }} |
-| **Location** | {{ $inquiry->event_location }} |
-| **Event date** | {{ $inquiry->event_date ?: '—' }} |
-| **Guests** | {{ $inquiry->guest_numbers ?: '—' }} |
-| **Budget** | {{ $inquiry->approximate_budget }} |
-| **Found us via** | {{ $inquiry->found_us_via }} |
-</x-mail::table>
+{{ $inquiry->first_name }} has just sent an inquiry through the website. Their details are below, and you can reply to this email to answer them directly.
 
-**Message**
+<x-mail::summary :items="$summary" />
 
+<x-mail::details :rows="$details" />
+
+<x-mail::quote label="Their message">
 {{ $inquiry->message }}
+</x-mail::quote>
 
 <x-mail::button :url="route('inquiries.index')">
 View in dashboard
 </x-mail::button>
 
-Reply to this email to answer {{ $inquiry->first_name }} directly.
+<x-slot:subcopy>
+Received on {{ $inquiry->created_at->timezone('Europe/London')->format('l j F Y \a\t g:ia') }}. This inquiry is also saved in your dashboard.
+</x-slot:subcopy>
 </x-mail::message>

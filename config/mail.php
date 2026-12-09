@@ -127,4 +127,22 @@ return [
 
     'inquiry_to' => env('MAIL_INQUIRY_TO', env('MAIL_FROM_ADDRESS', 'hello@example.com')),
 
+    /*
+    |--------------------------------------------------------------------------
+    | Markdown Mail Settings
+    |--------------------------------------------------------------------------
+    |
+    | Markdown emails use the brand theme and the components published to
+    | resources/views/vendor/mail, falling back to the framework's own.
+    |
+    */
+
+    'markdown' => [
+        'theme' => env('MAIL_MARKDOWN_THEME', 'almond'),
+
+        'paths' => [
+            resource_path('views/vendor/mail'),
+        ],
+    ],
+
 ];
