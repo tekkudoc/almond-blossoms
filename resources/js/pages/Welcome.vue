@@ -28,7 +28,7 @@ import { Head, Link } from '@inertiajs/vue3';
                     class="h-full w-full object-cover object-center"
                 />
                 <div
-                    class="absolute inset-0 bg-gradient-to-b from-brand-dark/60 via-brand-wine/30 to-brand-dark/80"
+                    class="absolute inset-0 bg-gradient-to-b from-brand-dark/35 via-brand-wine/15 to-brand-dark/45"
                 ></div>
             </div>
 
@@ -37,7 +37,7 @@ import { Head, Link } from '@inertiajs/vue3';
                 class="fade-up relative z-10 mx-auto mt-16 max-w-5xl px-4 text-center"
             >
                 <span
-                    class="mb-5 block text-sm font-semibold tracking-[0.25em] text-brand-light uppercase"
+                    class="mb-5 block text-sm font-semibold tracking-[0.25em] text-white uppercase [text-shadow:0_2px_12px_rgba(58,6,30,0.75)]"
                     style="animation-delay: 4.2s"
                 >
                     Essex, & Across U.K.
@@ -45,7 +45,7 @@ import { Head, Link } from '@inertiajs/vue3';
 
                 <!-- font-serif now maps to Lavishly Yours -->
                 <h1
-                    class="mb-6 font-serif text-6xl leading-tight text-white drop-shadow-lg md:text-7xl lg:text-8xl"
+                    class="mb-6 font-serif text-6xl leading-tight text-white [text-shadow:0_2px_12px_rgba(58,6,30,0.75)] md:text-7xl lg:text-8xl"
                     style="animation-delay: 4.4s"
                 >
                     Authentic & Sensational Weddings, <br />
@@ -81,19 +81,6 @@ import { Head, Link } from '@inertiajs/vue3';
         <section class="relative bg-brand-blush py-24 lg:py-40">
             <div class="mx-auto max-w-6xl px-6 lg:px-12">
                 <div class="mx-auto mb-16 max-w-4xl text-center">
-                    <svg
-                        class="mx-auto mb-6 h-8 w-8 text-brand-rose opacity-80"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="1"
-                    >
-                        <path
-                            d="M12 22c4-4 8-6 8-12A8 8 0 0 0 4 10c0 6 4 8 8 12z"
-                        ></path>
-                        <path d="M12 22v-7"></path>
-                    </svg>
-
                     <!-- font-signature now maps to Tangerine -->
                     <span
                         class="mb-2 block font-signature text-5xl text-brand-rose"
@@ -143,9 +130,9 @@ import { Head, Link } from '@inertiajs/vue3';
                     class="img-zoom-container group relative aspect-[21/9] w-full overflow-hidden rounded-sm bg-brand-light shadow-xl md:aspect-[24/9]"
                 >
                     <img
-                        src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=2000&auto=format&fit=crop"
-                        class="img-zoom h-full w-full object-cover"
-                        alt="Breathtaking Wedding Scene"
+                        src="/images/home/founder-banner.jpg"
+                        class="img-zoom h-full w-full object-cover object-[center_70%]"
+                        alt="Wedding cake surrounded by soft florals"
                     />
                     <div
                         class="absolute right-0 bottom-0 flex max-w-xs translate-y-2 transform flex-col items-center bg-brand-blush/90 p-6 text-center backdrop-blur-md transition-transform duration-1000 group-hover:translate-y-0 md:right-8 md:bottom-8 lg:p-8"
@@ -201,10 +188,6 @@ import { Head, Link } from '@inertiajs/vue3';
                     <div
                         class="absolute inset-0 flex flex-col justify-end p-8 md:p-12"
                     >
-                        <span
-                            class="mb-4 font-serif text-4xl text-brand-mauve opacity-50 transition-all duration-700 group-hover:-translate-y-2 group-hover:opacity-100 md:text-5xl"
-                            >01.</span
-                        >
                         <h3
                             class="mb-4 transform font-serif text-4xl whitespace-nowrap text-brand-blush transition-transform duration-700 group-hover:-translate-y-2 md:text-5xl"
                         >
@@ -243,10 +226,6 @@ import { Head, Link } from '@inertiajs/vue3';
                     <div
                         class="absolute inset-0 flex flex-col justify-end p-8 md:p-12"
                     >
-                        <span
-                            class="mb-4 font-serif text-4xl text-brand-mauve opacity-50 transition-all duration-700 group-hover:-translate-y-2 group-hover:opacity-100 md:text-5xl"
-                            >02.</span
-                        >
                         <h3
                             class="mb-4 transform font-serif text-4xl whitespace-nowrap text-brand-blush transition-transform duration-700 group-hover:-translate-y-2 md:text-5xl"
                         >
@@ -284,10 +263,6 @@ import { Head, Link } from '@inertiajs/vue3';
                     <div
                         class="absolute inset-0 flex flex-col justify-end p-8 md:p-12"
                     >
-                        <span
-                            class="mb-4 font-serif text-4xl text-brand-mauve opacity-50 transition-all duration-700 group-hover:-translate-y-2 group-hover:opacity-100 md:text-5xl"
-                            >03.</span
-                        >
                         <h3
                             class="mb-4 transform font-serif text-4xl whitespace-nowrap text-brand-blush transition-transform duration-700 group-hover:-translate-y-2 md:text-5xl"
                         >

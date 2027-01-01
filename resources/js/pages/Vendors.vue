@@ -5,10 +5,6 @@ import {
     FileSignature,
     MessageSquareQuote,
     HeartHandshake,
-    Sparkles,
-    Users,
-    ShieldCheck,
-    Baby,
 } from 'lucide-vue-next';
 import PublicLayout from '@/layouts/PublicLayout.vue';
 
@@ -25,7 +21,7 @@ defineOptions({ layout: PublicLayout });
         <section
             class="relative flex h-[70vh] w-full flex-col items-center justify-center overflow-hidden bg-brand-dark"
         >
-            <div class="absolute inset-0 h-full w-full opacity-60">
+            <div class="absolute inset-0 h-full w-full opacity-90">
                 <!-- Image of a perfectly empty, ready-to-go venue -->
                 <img
                     src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?q=80&w=2000&auto=format&fit=crop"
@@ -33,7 +29,7 @@ defineOptions({ layout: PublicLayout });
                     class="h-full w-full object-cover object-center"
                 />
                 <div
-                    class="absolute inset-0 bg-gradient-to-b from-brand-dark/80 via-brand-wine/40 to-brand-dark/90"
+                    class="absolute inset-0 bg-gradient-to-b from-brand-dark/40 via-brand-wine/15 to-brand-dark/50"
                 ></div>
             </div>
 
@@ -41,14 +37,14 @@ defineOptions({ layout: PublicLayout });
                 class="fade-up relative z-10 mx-auto mt-16 max-w-5xl px-4 text-center"
             >
                 <span
-                    class="mb-6 block text-[0.65rem] font-bold tracking-[0.3em] text-brand-rose uppercase"
+                    class="mb-6 block text-[0.65rem] font-bold tracking-[0.3em] text-white uppercase [text-shadow:0_2px_12px_rgba(58,6,30,0.75)]"
                     >Trusted Partnerships</span
                 >
                 <h1
-                    class="mb-6 font-serif text-5xl leading-[1.1] text-white drop-shadow-2xl md:text-6xl lg:text-8xl"
+                    class="mb-6 font-serif text-5xl leading-[1.1] text-white [text-shadow:0_2px_12px_rgba(58,6,30,0.75)] md:text-6xl lg:text-8xl"
                 >
                     Supporting Venues <br />
-                    <span class="font-light text-brand-rose italic"
+                    <span class="font-light text-white italic"
                         >with Seamless Events</span
                     >
                 </h1>
@@ -210,9 +206,6 @@ defineOptions({ layout: PublicLayout });
                     <div
                         class="group rounded-sm border border-brand-rose/20 bg-white/60 p-10 shadow-sm backdrop-blur-md transition-colors duration-500 hover:bg-white hover:shadow-xl"
                     >
-                        <Sparkles
-                            class="mb-6 h-8 w-8 text-brand-rose transition-transform duration-500 group-hover:scale-110"
-                        />
                         <h3 class="mb-3 font-serif text-2xl text-brand-wine">
                             Reliable Coordination
                         </h3>
@@ -228,9 +221,6 @@ defineOptions({ layout: PublicLayout });
                     <div
                         class="group rounded-sm border border-brand-rose/20 bg-white/60 p-10 shadow-sm backdrop-blur-md transition-colors duration-500 hover:bg-white hover:shadow-xl"
                     >
-                        <Users
-                            class="mb-6 h-8 w-8 text-brand-rose transition-transform duration-500 group-hover:scale-110"
-                        />
                         <h3 class="mb-3 font-serif text-2xl text-brand-wine">
                             Smooth Supplier Management
                         </h3>
@@ -246,9 +236,6 @@ defineOptions({ layout: PublicLayout });
                     <div
                         class="group rounded-sm border border-brand-rose/20 bg-white/60 p-10 shadow-sm backdrop-blur-md transition-colors duration-500 hover:bg-white hover:shadow-xl"
                     >
-                        <ShieldCheck
-                            class="mb-6 h-8 w-8 text-brand-rose transition-transform duration-500 group-hover:scale-110"
-                        />
                         <h3 class="mb-3 font-serif text-2xl text-brand-wine">
                             Reduced Venue Stress
                         </h3>
@@ -264,9 +251,6 @@ defineOptions({ layout: PublicLayout });
                     <div
                         class="group rounded-sm border border-brand-rose/20 bg-white/60 p-10 shadow-sm backdrop-blur-md transition-colors duration-500 hover:bg-white hover:shadow-xl"
                     >
-                        <Baby
-                            class="mb-6 h-8 w-8 text-brand-rose transition-transform duration-500 group-hover:scale-110"
-                        />
                         <h3 class="mb-3 font-serif text-2xl text-brand-wine">
                             Professional Guest Management
                         </h3>
@@ -286,7 +270,7 @@ defineOptions({ layout: PublicLayout });
         <!-- CRECHE INTEGRATION FOR VENUES (Dark Block) -->
         <!-- ========================================== -->
         <section
-            class="relative overflow-hidden bg-brand-wine py-24 text-brand-light lg:py-32"
+            class="relative overflow-hidden bg-brand-plum py-24 text-brand-light lg:py-32"
         >
             <div
                 class="pointer-events-none absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5 mix-blend-overlay"
@@ -298,7 +282,7 @@ defineOptions({ layout: PublicLayout });
                 >
                     <div class="w-full lg:w-1/2">
                         <span
-                            class="mb-4 block text-xs font-bold tracking-[0.25em] text-brand-rose uppercase"
+                            class="mb-4 block text-xs font-bold tracking-[0.25em] text-brand-light uppercase"
                             >A Unique Value Add</span
                         >
                         <h2

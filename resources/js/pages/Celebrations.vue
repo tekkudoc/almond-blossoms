@@ -37,7 +37,7 @@ const splitTitle = (title) => {
                     class="h-full w-full object-cover object-center"
                 />
                 <div
-                    class="absolute inset-0 bg-gradient-to-b from-brand-dark/40 via-brand-wine/20 to-brand-dark/70"
+                    class="absolute inset-0 bg-gradient-to-b from-brand-dark/30 via-brand-wine/10 to-brand-dark/55"
                 ></div>
             </div>
 
@@ -47,21 +47,21 @@ const splitTitle = (title) => {
                 style="animation-delay: 4.2s"
             >
                 <span
-                    class="mb-6 block text-[0.65rem] font-semibold tracking-[0.3em] text-brand-light uppercase"
+                    class="mb-6 block text-[0.65rem] font-semibold tracking-[0.3em] text-white uppercase [text-shadow:0_2px_12px_rgba(58,6,30,0.75)]"
                 >
                     Epic and Intimate Parties
                 </span>
                 <h1
-                    class="mb-6 font-serif text-4xl leading-[1.1] text-white drop-shadow-2xl sm:text-5xl md:text-7xl lg:text-8xl"
+                    class="mb-6 font-serif text-4xl leading-[1.1] text-white [text-shadow:0_2px_12px_rgba(58,6,30,0.75)] sm:text-5xl md:text-7xl lg:text-8xl"
                 >
                     Celebrations, Parties
                     <br />
-                    <span class="font-light text-brand-rose italic"
+                    <span class="font-light text-white italic"
                         >&amp; Events</span
                     >
                 </h1>
                 <p
-                    class="mx-auto max-w-2xl font-serif text-xl leading-relaxed text-brand-light/90 italic drop-shadow-md md:text-3xl"
+                    class="mx-auto max-w-2xl font-serif text-xl leading-relaxed text-white italic [text-shadow:0_2px_12px_rgba(58,6,30,0.75)] md:text-3xl"
                 >
                     Memorable milestones, flawlessly executed.
                 </p>
@@ -172,7 +172,7 @@ const splitTitle = (title) => {
         <!-- INVESTMENT & THE PITCH                       -->
         <!-- ============================================ -->
         <section
-            class="relative overflow-hidden border-t border-brand-rose/20 bg-brand-wine py-24 text-brand-light lg:py-40"
+            class="relative overflow-hidden border-t border-brand-rose/20 bg-brand-plum py-24 text-brand-light lg:py-40"
         >
             <div class="relative z-10 mx-auto max-w-7xl px-6 lg:px-12">
                 <div
@@ -181,7 +181,7 @@ const splitTitle = (title) => {
                     <!-- Content -->
                     <div>
                         <span
-                            class="mb-4 block text-xs font-semibold tracking-[0.25em] text-brand-rose uppercase"
+                            class="mb-4 block text-xs font-semibold tracking-[0.25em] text-brand-light uppercase"
                         >
                             The Promise
                         </span>
@@ -214,7 +214,7 @@ const splitTitle = (title) => {
 
                     <!-- Pricing pull-quote -->
                     <div
-                        class="relative flex w-full flex-col justify-center border border-brand-rose/30 bg-brand-dark/50 p-8 shadow-2xl md:aspect-[4/3] lg:p-16"
+                        class="relative flex w-full flex-col justify-center border border-brand-rose/30 bg-brand-dark/30 p-8 shadow-2xl md:aspect-[4/3] lg:p-16"
                     >
                         <span
                             class="pointer-events-none absolute -top-6 -right-6 font-serif text-9xl text-brand-rose italic opacity-20 select-none"
@@ -222,7 +222,7 @@ const splitTitle = (title) => {
                             "
                         </span>
                         <span
-                            class="mb-6 block text-xs font-semibold tracking-widest text-brand-rose uppercase"
+                            class="mb-6 block text-xs font-semibold tracking-widest text-brand-light uppercase"
                         >
                             Investment Guide
                         </span>
@@ -237,7 +237,7 @@ const splitTitle = (title) => {
                             class="flex flex-wrap items-end gap-4 border-t border-brand-rose/20 pt-8"
                         >
                             <span
-                                class="font-serif text-6xl leading-none text-brand-rose italic lg:text-7xl"
+                                class="font-serif text-4xl leading-none text-brand-rose italic lg:text-5xl"
                             >
                                 10%
                             </span>

@@ -9,6 +9,7 @@
     --color-brand-mauve: #976473;      /* deep background accent, secondary text */
     --color-brand-wine: #590A2F;       /* logo dark: body text, dark sections */
     --color-brand-dark: #3A061E;       /* darker shade of the logo colour, overlays */
+    --color-brand-plum: #7A2447;       /* lighter wine for dark sections, still readable under white text */
     --color-brand-heading: #9E3A58;    /* main headings */
     --color-brand-subheading: #AB1A5D; /* subheadings, logo monogram */
     --color-brand-link: #AB1A5D;       /* link buttons and link texts (logo magenta; #C64CBE from the note clashed) */

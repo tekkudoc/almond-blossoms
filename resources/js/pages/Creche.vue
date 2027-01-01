@@ -81,8 +81,6 @@ defineOptions({ layout: PublicLayout });
 
             <div class="cards-grid">
                 <div class="card">
-                    <span class="card-num">01</span>
-                    <div class="card-icon">🌸</div>
                     <h3>Babies</h3>
                     <p>
                         A completely quiet and calm space designed specifically
@@ -91,8 +89,6 @@ defineOptions({ layout: PublicLayout });
                     </p>
                 </div>
                 <div class="card">
-                    <span class="card-num">02</span>
-                    <div class="card-icon">✨</div>
                     <h3>Toddlers &amp; Children</h3>
                     <p>
                         Highly engaging entertainment, creative activities, and
@@ -101,8 +97,6 @@ defineOptions({ layout: PublicLayout });
                     </p>
                 </div>
                 <div class="card">
-                    <span class="card-num">03</span>
-                    <div class="card-icon">🎀</div>
                     <h3>Flexible Care</h3>
                     <p>
                         Continuous, flexible care throughout the entire duration
@@ -293,7 +287,7 @@ defineOptions({ layout: PublicLayout });
     --blush: var(--color-brand-petal);
     --light: var(--color-brand-blush);
     --cream: #faf4ef;
-    --dark: var(--color-brand-dark);
+    --plum: var(--color-brand-plum);
     --heading: var(--color-brand-heading);
     --subheading: var(--color-brand-subheading);
     --link: var(--color-brand-link);
@@ -321,12 +315,11 @@ defineOptions({ layout: PublicLayout });
     background:
         linear-gradient(
             160deg,
-            color-mix(in srgb, var(--wine) 62%, transparent) 0%,
-            color-mix(in srgb, var(--wine) 28%, transparent) 60%,
-            color-mix(in srgb, var(--wine) 55%, transparent) 100%
+            color-mix(in srgb, var(--wine) 35%, transparent) 0%,
+            color-mix(in srgb, var(--wine) 12%, transparent) 60%,
+            color-mix(in srgb, var(--wine) 30%, transparent) 100%
         ),
-        url('/images/creche/hero.jpg')
-            center / cover no-repeat;
+        url('/images/creche/hero.jpg') center / cover no-repeat;
     transform: scale(1.04);
     animation: heroZoom 18s ease-in-out infinite alternate;
 }
@@ -366,6 +359,8 @@ defineOptions({ layout: PublicLayout });
     text-align: center;
     padding: 2rem;
     max-width: 860px;
+    text-shadow: 0 2px 12px
+        color-mix(in srgb, var(--color-brand-dark) 75%, transparent);
 }
 
 .hero-eyebrow {
@@ -374,7 +369,7 @@ defineOptions({ layout: PublicLayout });
     font-size: 0.65rem;
     letter-spacing: 0.35em;
     text-transform: uppercase;
-    color: var(--rose);
+    color: #fff;
     margin-bottom: 2rem;
     opacity: 0;
     animation: fadeUp 1s 0.4s forwards;
@@ -400,13 +395,13 @@ defineOptions({ layout: PublicLayout });
 }
 .hero-title em {
     font-style: italic;
-    color: color-mix(in srgb, var(--rose) 90%, transparent);
+    color: var(--blush);
 }
 .hero-sub {
     font-weight: 200;
     font-size: 1rem;
     letter-spacing: 0.1em;
-    color: rgba(255, 255, 255, 0.7);
+    color: rgba(255, 255, 255, 0.95);
     opacity: 0;
     animation: fadeUp 1s 1.3s forwards;
 }
@@ -567,21 +562,6 @@ defineOptions({ layout: PublicLayout });
     transform: translateY(-6px);
     box-shadow: 0 24px 60px color-mix(in srgb, var(--wine) 10%, transparent);
 }
-.card-num {
-    font-family: 'Tangerine', cursive;
-    font-style: italic;
-    font-size: 5rem;
-    color: color-mix(in srgb, var(--rose) 12%, transparent);
-    position: absolute;
-    top: 1rem;
-    right: 1.5rem;
-    line-height: 1;
-    user-select: none;
-}
-.card-icon {
-    font-size: 2rem;
-    margin-bottom: 1.5rem;
-}
 .card h3 {
     font-family: 'Lavishly Yours', cursive;
     font-weight: 500;
@@ -616,7 +596,7 @@ defineOptions({ layout: PublicLayout });
 /* SAFETY                                  */
 /* ─────────────────────────────────────── */
 .safety {
-    background: var(--dark);
+    background: var(--plum);
     padding: 8rem 2rem;
     position: relative;
     overflow: hidden;
@@ -647,7 +627,7 @@ defineOptions({ layout: PublicLayout });
     align-items: center;
 }
 .safety-left .section-label {
-    color: var(--rose);
+    color: var(--blush);
 }
 .safety-left h2 {
     font-family: 'Lavishly Yours', cursive;
@@ -676,7 +656,7 @@ defineOptions({ layout: PublicLayout });
     font-weight: 500;
     letter-spacing: 0.3em;
     text-transform: uppercase;
-    color: var(--rose);
+    color: var(--blush);
 }
 .ratios-card {
     background: rgba(255, 255, 255, 0.04);

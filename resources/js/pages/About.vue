@@ -125,9 +125,9 @@ const faqs = [
                     class="image-reveal relative aspect-[16/9] w-full overflow-hidden rounded-sm bg-brand-light shadow-xl md:aspect-[21/9]"
                 >
                     <img
-                        src="/images/about/hero.jpg"
+                        src="/images/about/banner.jpg"
                         class="h-full w-full object-cover"
-                        alt="Beautiful landscape setup"
+                        alt="Wedding table setting"
                     />
                 </div>
             </div>
@@ -252,35 +252,13 @@ const faqs = [
                         </div>
                     </div>
                     <div
-                        class="relative order-1 h-[500px] w-full sm:h-[600px] lg:order-2"
+                        class="img-zoom-container order-1 aspect-[2/3] w-full max-w-lg justify-self-center overflow-hidden rounded-sm shadow-2xl lg:order-2"
                     >
-                        <div
-                            class="img-zoom-container absolute top-0 left-0 z-10 h-4/5 w-2/3 overflow-hidden rounded-sm bg-brand-dark shadow-xl"
-                        >
-                            <img
-                                src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?q=80&w=800&auto=format&fit=crop"
-                                class="img-zoom h-full w-full object-cover"
-                                alt="Nature Inspiration"
-                            />
-                        </div>
-                        <div
-                            class="img-zoom-container absolute top-12 right-0 z-20 aspect-square w-1/2 overflow-hidden rounded-sm border-[6px] border-brand-light bg-brand-blush shadow-2xl"
-                        >
-                            <img
-                                src="https://images.unsplash.com/photo-1518049362265-d5b2a6467637?q=80&w=600&auto=format&fit=crop"
-                                class="img-zoom h-full w-full object-cover"
-                                alt="Art Gallery Inspiration"
-                            />
-                        </div>
-                        <div
-                            class="img-zoom-container absolute right-12 -bottom-6 z-30 aspect-[4/3] w-3/5 overflow-hidden rounded-sm border-[6px] border-brand-light bg-brand-rose shadow-2xl"
-                        >
-                            <img
-                                src="https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=600&auto=format&fit=crop"
-                                class="img-zoom h-full w-full object-cover"
-                                alt="Table Details"
-                            />
-                        </div>
+                        <img
+                            src="/images/about/judith-passion.jpg"
+                            class="img-zoom h-full w-full object-cover"
+                            alt="Judith in a black outfit"
+                        />
                     </div>
                 </div>
             </div>
@@ -288,7 +266,7 @@ const faqs = [
 
         <!-- SECTION 3: PLANNING POWER HOUR -->
         <section
-            class="relative overflow-hidden bg-brand-wine py-24 text-brand-light lg:py-32"
+            class="relative overflow-hidden bg-brand-plum py-24 text-brand-light lg:py-32"
         >
             <div
                 class="pointer-events-none absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5 mix-blend-overlay"
@@ -313,7 +291,7 @@ const faqs = [
                     </div>
                     <div>
                         <span
-                            class="mb-4 block text-xs font-semibold tracking-[0.25em] text-brand-rose uppercase"
+                            class="mb-4 block text-xs font-semibold tracking-[0.25em] text-brand-light uppercase"
                             >Let's Talk</span
                         >
                         <h2
@@ -393,7 +371,7 @@ const faqs = [
                         </div>
                         <div class="border-t border-brand-rose/20 pt-8">
                             <h5
-                                class="mb-2 text-xs font-semibold tracking-widest text-brand-rose uppercase"
+                                class="mb-2 text-xs font-semibold tracking-widest text-brand-light uppercase"
                             >
                                 Investment
                             </h5>
@@ -451,7 +429,7 @@ const faqs = [
                             class="group flex w-full items-center justify-between p-6 text-left focus:outline-none md:p-8"
                         >
                             <span
-                                class="pr-8 font-serif text-2xl text-brand-wine transition-colors group-hover:text-brand-rose"
+                                class="pr-8 font-sans text-lg text-brand-wine transition-colors group-hover:text-brand-rose"
                             >
                                 {{ faq.question }}
                             </span>

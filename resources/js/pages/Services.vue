@@ -62,10 +62,6 @@ defineOptions({ layout: PublicLayout });
                 <div
                     class="relative flex h-auto w-full flex-col justify-center p-12 md:h-full md:w-1/2 lg:p-24"
                 >
-                    <span
-                        class="pointer-events-none absolute top-20 left-12 font-serif text-[12rem] leading-none text-brand-rose/10 italic select-none lg:left-24"
-                        >01</span
-                    >
                     <div class="relative z-10">
                         <span
                             class="mb-6 block w-max border-b border-brand-rose/30 pb-2 text-xs font-semibold tracking-[0.25em] text-brand-rose uppercase"
@@ -100,20 +96,16 @@ defineOptions({ layout: PublicLayout });
 
             <!-- 02. CELEBRATIONS -->
             <section
-                class="relative z-20 flex h-auto w-full flex-col items-center justify-center overflow-hidden bg-brand-wine text-brand-light shadow-[0_-20px_50px_rgba(0,0,0,0.3)] md:sticky md:top-0 md:h-[100svh] md:flex-row-reverse"
+                class="relative z-20 flex h-auto w-full flex-col items-center justify-center overflow-hidden bg-brand-plum text-brand-light shadow-[0_-20px_50px_rgba(0,0,0,0.3)] md:sticky md:top-0 md:h-[100svh] md:flex-row-reverse"
             >
                 <div
                     class="relative flex h-auto w-full flex-col justify-center p-12 md:h-full md:w-1/2 lg:p-24"
                 >
-                    <span
-                        class="pointer-events-none absolute top-20 right-12 font-serif text-[12rem] leading-none text-brand-rose/5 italic select-none lg:right-24"
-                        >02</span
-                    >
                     <div
                         class="relative z-10 flex flex-col md:ml-auto md:items-end md:text-right"
                     >
                         <span
-                            class="mb-6 block w-max border-b border-brand-rose/30 pb-2 text-xs font-semibold tracking-[0.25em] text-brand-rose uppercase"
+                            class="mb-6 block w-max border-b border-brand-rose/30 pb-2 text-xs font-semibold tracking-[0.25em] text-brand-light uppercase"
                             >Exclusive Soirées</span
                         >
                         <h2
@@ -139,8 +131,8 @@ defineOptions({ layout: PublicLayout });
                         class="absolute inset-0 z-10 bg-brand-dark/20 transition-colors duration-1000 group-hover:bg-transparent"
                     ></div>
                     <img
-                        src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?q=80&w=1200"
-                        class="img-zoom h-full w-full object-cover"
+                        src="/images/services/celebrations.jpg"
+                        class="img-zoom h-full w-full object-cover object-[20%_center]"
                         alt="Luxury Events"
                     />
                 </div>
@@ -153,10 +145,6 @@ defineOptions({ layout: PublicLayout });
                 <div
                     class="relative flex h-auto w-full flex-col justify-center p-12 md:h-full md:w-1/2 lg:p-24"
                 >
-                    <span
-                        class="pointer-events-none absolute top-20 left-12 font-serif text-[12rem] leading-none text-brand-rose/10 italic select-none lg:left-24"
-                        >03</span
-                    >
                     <div class="relative z-10">
                         <span
                             class="mb-6 block w-max border-b border-brand-rose/30 pb-2 text-xs font-semibold tracking-[0.25em] text-brand-rose uppercase"
@@ -182,8 +170,8 @@ defineOptions({ layout: PublicLayout });
                     class="group h-[50vh] w-full overflow-hidden md:h-full md:w-1/2"
                 >
                     <img
-                        src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?q=80&w=1200"
-                        class="img-zoom h-full w-full object-cover"
+                        src="/images/services/creche.jpg"
+                        class="img-zoom h-full w-full object-cover object-[30%_center]"
                         alt="Events Creche"
                     />
                 </div>
@@ -191,7 +179,7 @@ defineOptions({ layout: PublicLayout });
 
             <!-- MISSION STATEMENT -->
             <section
-                class="relative z-40 overflow-hidden bg-brand-dark px-6 py-32 text-center shadow-[0_-30px_60px_rgba(0,0,0,0.5)] lg:py-48"
+                class="relative z-40 overflow-hidden bg-brand-plum px-6 py-32 text-center shadow-[0_-30px_60px_rgba(0,0,0,0.5)] lg:py-48"
             >
                 <div class="pointer-events-none absolute inset-0 opacity-10">
                     <img
@@ -271,10 +259,8 @@ defineOptions({ layout: PublicLayout });
                                 </p>
                             </div>
                             <div
-                                class="absolute left-0 z-20 flex hidden h-12 w-12 items-center justify-center rounded-full border-[3px] border-brand-rose bg-brand-blush font-serif text-xl text-brand-wine shadow-lg transition-colors duration-500 group-hover:bg-brand-rose group-hover:text-white md:left-1/2 md:-ml-6 md:flex"
-                            >
-                                1
-                            </div>
+                                class="absolute z-20 hidden h-4 w-4 rounded-full border-[3px] border-brand-rose bg-brand-blush transition-colors duration-500 group-hover:bg-brand-rose md:left-1/2 md:-ml-2 md:block"
+                            ></div>
                             <div class="w-full md:w-1/2"></div>
                         </div>
 
@@ -307,10 +293,8 @@ defineOptions({ layout: PublicLayout });
                                 </p>
                             </div>
                             <div
-                                class="absolute left-0 z-20 flex hidden h-12 w-12 items-center justify-center rounded-full border-[3px] border-brand-rose bg-brand-blush font-serif text-xl text-brand-wine shadow-lg transition-colors duration-500 group-hover:bg-brand-rose group-hover:text-white md:left-1/2 md:-ml-6 md:flex"
-                            >
-                                2
-                            </div>
+                                class="absolute z-20 hidden h-4 w-4 rounded-full border-[3px] border-brand-rose bg-brand-blush transition-colors duration-500 group-hover:bg-brand-rose md:left-1/2 md:-ml-2 md:block"
+                            ></div>
                             <div class="w-full md:w-1/2"></div>
                         </div>
 
@@ -346,10 +330,8 @@ defineOptions({ layout: PublicLayout });
                                 >
                             </div>
                             <div
-                                class="absolute left-0 z-20 flex hidden h-12 w-12 items-center justify-center rounded-full border-[3px] border-brand-rose bg-brand-blush font-serif text-xl text-brand-wine shadow-lg transition-colors duration-500 group-hover:bg-brand-rose group-hover:text-white md:left-1/2 md:-ml-6 md:flex"
-                            >
-                                3
-                            </div>
+                                class="absolute z-20 hidden h-4 w-4 rounded-full border-[3px] border-brand-rose bg-brand-blush transition-colors duration-500 group-hover:bg-brand-rose md:left-1/2 md:-ml-2 md:block"
+                            ></div>
                             <div class="w-full md:w-1/2"></div>
                         </div>
                     </div>

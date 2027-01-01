@@ -25,7 +25,7 @@ defineOptions({
                     class="h-full w-full object-cover object-top"
                 />
                 <div
-                    class="absolute inset-0 bg-gradient-to-b from-brand-dark/40 via-brand-wine/20 to-brand-dark/70"
+                    class="absolute inset-0 bg-gradient-to-b from-brand-dark/30 via-brand-wine/10 to-brand-dark/55"
                 ></div>
             </div>
 
@@ -35,21 +35,19 @@ defineOptions({
                 style="animation-delay: 4.2s"
             >
                 <span
-                    class="mb-6 block text-[0.65rem] font-semibold tracking-[0.3em] text-brand-light uppercase"
+                    class="mb-6 block text-[0.65rem] font-semibold tracking-[0.3em] text-white uppercase [text-shadow:0_2px_12px_rgba(58,6,30,0.75)]"
                 >
                     Almond-Blossoms Events
                 </span>
                 <h1
-                    class="mb-6 font-serif text-4xl leading-[1.1] text-white drop-shadow-2xl sm:text-5xl md:text-7xl lg:text-8xl"
+                    class="mb-6 font-serif text-4xl leading-[1.1] text-white [text-shadow:0_2px_12px_rgba(58,6,30,0.75)] sm:text-5xl md:text-7xl lg:text-8xl"
                 >
                     Wedding Planning
                     <br />
-                    <span class="font-light text-brand-rose italic"
-                        >Services</span
-                    >
+                    <span class="font-light text-white italic">Services</span>
                 </h1>
                 <p
-                    class="mx-auto max-w-2xl font-serif text-xl leading-relaxed text-brand-light/90 italic drop-shadow-md md:text-3xl"
+                    class="mx-auto max-w-2xl font-serif text-xl leading-relaxed text-white italic [text-shadow:0_2px_12px_rgba(58,6,30,0.75)] md:text-3xl"
                 >
                     Relaxed Celebrations &amp; Cherished Memories
                 </p>
@@ -70,20 +68,6 @@ defineOptions({
             class="border-b border-brand-rose/20 bg-brand-blush py-24 text-center lg:py-32"
         >
             <div class="mx-auto max-w-4xl px-6">
-                <svg
-                    class="mx-auto mb-8 h-8 w-8 text-brand-rose opacity-80"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                >
-                    <path
-                        d="M12 22c4-4 8-6 8-12A8 8 0 0 0 4 10c0 6 4 8 8 12z"
-                    ></path>
-                    <path d="M12 22v-7"></path>
-                </svg>
                 <h2
                     class="mb-8 font-serif text-2xl leading-[1.4] font-light text-brand-wine sm:text-3xl md:text-5xl"
                 >
@@ -233,9 +217,9 @@ defineOptions({
                             </p>
                             <div class="mb-8 flex flex-wrap items-end gap-4">
                                 <span
-                                    class="font-serif text-5xl leading-none text-brand-wine italic lg:text-7xl"
+                                    class="font-serif text-3xl leading-none text-brand-wine italic lg:text-5xl"
                                 >
-                                    £4,000
+                                    £5,000
                                 </span>
                                 <div class="flex flex-col pb-2">
                                     <span
@@ -246,7 +230,7 @@ defineOptions({
                                     <span
                                         class="text-xs font-light text-brand-wine/70"
                                     >
-                                        Or 10% – 15% of your budget
+                                        Or 12% – 15% of your budget
                                     </span>
                                 </div>
                             </div>
@@ -365,9 +349,9 @@ defineOptions({
                                     From
                                 </span>
                                 <span
-                                    class="font-serif text-5xl leading-none text-brand-wine italic lg:text-7xl"
+                                    class="font-serif text-3xl leading-none text-brand-wine italic lg:text-5xl"
                                 >
-                                    £2,000
+                                    £3,000
                                 </span>
                             </div>
                             <p
@@ -498,9 +482,9 @@ defineOptions({
                                     From
                                 </span>
                                 <span
-                                    class="font-serif text-5xl leading-none text-brand-wine italic lg:text-7xl"
+                                    class="font-serif text-3xl leading-none text-brand-wine italic lg:text-5xl"
                                 >
-                                    £1,000
+                                    £1,500
                                 </span>
                             </div>
                             <p

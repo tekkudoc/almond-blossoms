@@ -109,20 +109,12 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
                                     class="flex items-center justify-between border-b border-brand-rose/10 px-6 py-4 text-xs font-semibold tracking-[0.15em] text-brand-link uppercase transition-colors hover:bg-brand-light hover:text-brand-rose"
                                 >
                                     Weddings
-                                    <span
-                                        class="font-serif text-lg text-brand-rose/50 italic"
-                                        >I.</span
-                                    >
                                 </Link>
                                 <Link
                                     href="/celebrations"
                                     class="flex items-center justify-between border-b border-brand-rose/10 px-6 py-4 text-xs font-semibold tracking-[0.15em] text-brand-link uppercase transition-colors hover:bg-brand-light hover:text-brand-rose"
                                 >
                                     Celebrations
-                                    <span
-                                        class="font-serif text-lg text-brand-rose/50 italic"
-                                        >II.</span
-                                    >
                                 </Link>
                                 <!-- ADDED: Event Creche -->
                                 <Link
@@ -130,20 +122,12 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
                                     class="flex items-center justify-between px-6 py-4 text-xs font-semibold tracking-[0.15em] text-brand-link uppercase transition-colors hover:bg-brand-light hover:text-brand-rose"
                                 >
                                     Event Creche
-                                    <span
-                                        class="font-serif text-lg text-brand-rose/50 italic"
-                                        >III.</span
-                                    >
                                 </Link>
                                 <Link
                                     href="/vendors"
                                     class="flex items-center justify-between px-6 py-4 text-xs font-semibold tracking-[0.15em] text-brand-link uppercase transition-colors hover:bg-brand-light hover:text-brand-rose"
                                 >
                                     Vendors & Venues
-                                    <span
-                                        class="font-serif text-lg text-brand-rose/50 italic"
-                                        >IV.</span
-                                    >
                                 </Link>
                             </div>
                         </div>
@@ -278,10 +262,6 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
                                 @click="closeMenu"
                                 class="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-brand-wine/70 uppercase transition-colors hover:text-brand-rose"
                             >
-                                <span
-                                    class="font-serif text-sm text-brand-mauve italic"
-                                    >I.</span
-                                >
                                 Weddings
                             </Link>
                             <Link
@@ -289,10 +269,6 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
                                 @click="closeMenu"
                                 class="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-brand-wine/70 uppercase transition-colors hover:text-brand-rose"
                             >
-                                <span
-                                    class="font-serif text-sm text-brand-mauve italic"
-                                    >II.</span
-                                >
                                 Celebrations
                             </Link>
                             <!-- ADDED: Event Creche -->
@@ -301,10 +277,6 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
                                 @click="closeMenu"
                                 class="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-brand-wine/70 uppercase transition-colors hover:text-brand-rose"
                             >
-                                <span
-                                    class="font-serif text-sm text-brand-mauve italic"
-                                    >III.</span
-                                >
                                 Event Creche
                             </Link>
 
@@ -313,10 +285,6 @@ onUnmounted(() => document.removeEventListener('keydown', handleEscape));
                                 @click="closeMenu"
                                 class="flex items-center gap-3 text-xs font-semibold tracking-[0.2em] text-brand-wine/70 uppercase transition-colors hover:text-brand-rose"
                             >
-                                <span
-                                    class="font-serif text-sm text-brand-mauve italic"
-                                    >IV.</span
-                                >
                                 Vendors & Venues
                             </Link>
                         </div>

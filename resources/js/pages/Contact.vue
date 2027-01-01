@@ -153,9 +153,6 @@ watch(
                     <div
                         class="mb-10 flex items-center gap-4 border-b border-brand-rose/20 pb-4"
                     >
-                        <span class="font-serif text-3xl text-brand-rose italic"
-                            >01.</span
-                        >
                         <h2 class="font-serif text-3xl text-brand-wine">
                             Your Details
                         </h2>
@@ -245,9 +242,6 @@ watch(
                     <div
                         class="mb-10 flex items-center gap-4 border-b border-brand-rose/20 pb-4"
                     >
-                        <span class="font-serif text-3xl text-brand-rose italic"
-                            >02.</span
-                        >
                         <h2 class="font-serif text-3xl text-brand-wine">
                             The Celebration
                         </h2>
@@ -394,9 +388,6 @@ watch(
                     <div
                         class="mb-10 flex items-center gap-4 border-b border-brand-rose/20 pb-4"
                     >
-                        <span class="font-serif text-3xl text-brand-rose italic"
-                            >03.</span
-                        >
                         <h2 class="font-serif text-3xl text-brand-wine">
                             The Vision
                         </h2>

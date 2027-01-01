@@ -74,8 +74,8 @@ const archivePosts = computed(() =>
                             style="animation-delay: 4.4s"
                         >
                             <img
-                                src="https://images.unsplash.com/photo-1518049362265-d5b2a6467637?q=80&w=800&auto=format&fit=crop"
-                                alt="Bridal Details"
+                                src="/images/journal/hero.jpg"
+                                alt="Judith typing at a laptop"
                                 class="img-zoom h-full w-full object-cover object-center"
                             />
                         </div>
