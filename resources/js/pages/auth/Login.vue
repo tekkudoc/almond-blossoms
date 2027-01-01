@@ -11,7 +11,7 @@ import { Label } from '@/components/ui/label';
 import { Spinner } from '@/components/ui/spinner';
 import { store } from '@/routes/login';
 import { request } from '@/routes/password';
-import PublicLayout from '@/Layouts/PublicLayout.vue';
+import PublicLayout from '@/layouts/PublicLayout.vue';
 
 defineOptions({
     layout: PublicLayout,

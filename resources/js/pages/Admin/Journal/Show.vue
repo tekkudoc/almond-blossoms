@@ -1,5 +1,5 @@
 <script>
-import PublicLayout from '@/Layouts/PublicLayout.vue';
+import PublicLayout from '@/layouts/PublicLayout.vue';
 export default { layout: PublicLayout };
 </script>
 

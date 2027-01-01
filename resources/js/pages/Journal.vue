@@ -1,7 +1,7 @@
 <script setup>
 import { Head, Link } from '@inertiajs/vue3';
 import { computed } from 'vue';
-import PublicLayout from '@/Layouts/PublicLayout.vue';
+import PublicLayout from '@/layouts/PublicLayout.vue';
 
 defineOptions({
     layout: PublicLayout,
